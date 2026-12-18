@@ -1,0 +1,83 @@
+{
+  "scope": "Componente real em Edge, com endpoint interceptado apenas no navegador. Nenhuma entrega real.",
+  "tests": [
+    {
+      "name": "Formulário vazio",
+      "passed": true,
+      "detail": "Erros visíveis, foco no nome e zero requisições."
+    },
+    {
+      "name": "Máscara e validação condicional",
+      "passed": true,
+      "detail": "DDI removido e máscara BR aplicada; Outro exige especificação; consentimento obrigatório."
+    },
+    {
+      "name": "Estado de envio pendente",
+      "passed": true,
+      "detail": "Botão e campos bloqueados; aria-busy=true; nenhum sucesso antecipado."
+    },
+    {
+      "name": "HTTP 200 sem recibo",
+      "passed": true,
+      "detail": "Sem modal; aviso de falha e respostas preservadas."
+    },
+    {
+      "name": "HTTP 500",
+      "passed": true,
+      "detail": "Sem falso sucesso; dados e requestId preservados para nova tentativa."
+    },
+    {
+      "name": "Recibo válido",
+      "passed": true,
+      "detail": "Abre modal somente após confirmação; limpa campos e consentimento."
+    },
+    {
+      "name": "Teclado no modal",
+      "passed": true,
+      "focusSequence": [
+        {
+          "tag": "BUTTON",
+          "text": "Continuar no site",
+          "insideDialog": true
+        },
+        {
+          "tag": "BODY",
+          "text": "",
+          "insideDialog": false
+        },
+        {
+          "tag": "BUTTON",
+          "text": "",
+          "insideDialog": true
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Continuar no site",
+          "insideDialog": true
+        },
+        {
+          "tag": "BODY",
+          "text": "",
+          "insideDialog": false
+        }
+      ],
+      "detail": "Tab não alcança elementos interativos de fundo; Edge intercala BODY ao circular foco no diálogo nativo."
+    },
+    {
+      "name": "Escape e retorno de foco",
+      "passed": false,
+      "activeElement": "BODY",
+      "detail": "Escape fecha modal, porém foco termina em BODY em vez do botão de envio. O botão estava desabilitado durante a requisição antes da montagem do diálogo."
+    }
+  ],
+  "console": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+    }
+  ],
+  "externalRequestsBlocked": [],
+  "interceptedRequests": 3,
+  "executionCompleted": true,
+  "success": false
+}

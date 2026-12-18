@@ -1,0 +1,92 @@
+/* O mesmo acabamento amarelo nos botões e nos destaques de texto. */
+:root {
+  --yellow-gradient: linear-gradient(115deg, #ffffd9 0%, #feffaf 44%, #ebcc6d 100%);
+  --yellow-gradient-hover: linear-gradient(115deg, #ffffc8 0%, #f8ef96 44%, #e9c766 100%);
+}
+
+/* Um único componente para todos os pontos de agendamento. */
+.button.appointment-button {
+  min-height: 56px;
+  padding: 17px 26px;
+  border: 1px solid var(--yellow);
+  border-radius: 5px;
+  background: var(--yellow);
+  background-image: var(--yellow-gradient);
+  color: var(--purple);
+  font-family: Inter, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: normal;
+  text-align: center;
+}
+.button.appointment-button:hover { background: #f3f59e; background-image: var(--yellow-gradient-hover); border-color: #f3f59e; color: var(--purple); transform: translateY(-2px); box-shadow: 0 7px 22px rgb(29 29 29 / 12%); }
+.appointment-button:focus-visible { outline: 3px solid var(--purple); outline-offset: 5px; }
+.hero .appointment-button:focus-visible, .psychotherapy-section .appointment-button:focus-visible, .final-ct .appointment-button:focus-visible, .professional-footer .appointment-button:focus-visible { outline-color: var(--yellow); }
+.professional-footer .appointment-button { margin-top: 12px; }
+.header .desktop-nav a.header-contact, .header .mobile-nav > a.header-contact {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 11px 23px;
+  border: 1px solid var(--yellow);
+  border-radius: 5px;
+  background: var(--yellow);
+  background-image: var(--yellow-gradient);
+  color: var(--graphite);
+  font-family: Inter, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  transition: background .25s var(--ease), transform .25s var(--ease), box-shadow .25s var(--ease);
+}
+.header .desktop-nav a.header-contact::after { display: none; }
+.header .desktop-nav a.header-contact:hover, .header .mobile-nav > a.header-contact:hover { background: #f3f59e; background-image: var(--yellow-gradient-hover); border-color: #f3f59e; color: var(--graphite); transform: translateY(-1px); box-shadow: 0 4px 15px rgb(29 29 29 / 12%); }
+.header .mobile-nav > a.header-contact { margin-top: 16px; min-height: 52px; }
+.profile-actions { align-items: center; }
+.profile-socials { display: flex; align-items: center; gap: 12px; }
+.profile-social { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border: 1px solid rgb(95 74 139 / 24%); border-radius: 50%; color: var(--purple); transition: background .25s, transform .25s; }
+a.profile-social:hover { background: rgb(95 74 139 / 6%); transform: translateY(-2px); }
+.profile-social-pending { position: relative; color: rgb(95 74 139 / 50%); border-style: dashed; cursor: default; }
+.profile-social-pending small { position: absolute; top: calc(100% + 3px); left: 50%; transform: translateX(-50%); white-space: nowrap; color: var(--muted); font-size: 11px; line-height: 1.5; }
+.psychotherapy-cta { margin-top: 36px; text-align: center; }
+.offering-motion .psychotherapy-cta { opacity: var(--booking-opacity, 0); transform: translateY(var(--booking-y, 14px)); }
+.professional-footer-bottom a { padding-block: 8px; color: inherit; font-size: 12px; line-height: 1.7; }
+
+/* A cor sólida continua disponível se o navegador não recortar o fundo no texto. */
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+  .hero h1 em,
+  .manifesto-emphasis,
+  .psychotherapy-heading h2,
+  .final-ct h2 em {
+    background-image: var(--yellow-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+}
+
+@media (forced-colors: active) {
+  .hero h1 em,
+  .manifesto-emphasis,
+  .psychotherapy-heading h2,
+  .final-ct h2 em {
+    background-image: none;
+    color: CanvasText;
+  }
+
+  .button.appointment-button,
+  .header .desktop-nav a.header-contact,
+  .header .mobile-nav > a.header-contact {
+    background-image: none;
+  }
+}
+@media (max-width: 390px) {
+  .profile-actions { flex-direction: row; gap: 18px; }
+  .profile-actions > .button { width: 100%; }
+  .profile-actions > .profile-socials { width: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .button.appointment-button:hover, a.profile-social:hover, .header .desktop-nav a.header-contact:hover, .header .mobile-nav > a.header-contact:hover { transform: none; }
+}

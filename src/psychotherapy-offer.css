@@ -1,0 +1,108 @@
+/* O painel cobre o Sobre Mim depois da leitura, mantendo a rolagem nativa. */
+.offering-motion .profile-section { position: sticky; top: var(--profile-top, 0px); }
+
+.psychotherapy-section {
+  position: relative;
+  z-index: 3;
+  background: var(--purple);
+  color: #fff;
+  border-radius: 24px 24px 0 0;
+  box-shadow: 0 -18px 50px rgb(29 29 29 / 7%);
+}
+
+.psychotherapy-intro,
+.psychotherapy-stage { position: relative; }
+.psychotherapy-inner {
+  min-height: 100svh;
+  padding-block: clamp(104px, 13svh, 148px) 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.psychotherapy-heading { margin-bottom: clamp(20px, 3svh, 34px); }
+.psychotherapy-introduction {
+  margin: 0 0 12px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #fff;
+  letter-spacing: .035em;
+}
+.psychotherapy-heading h2 {
+  color: var(--yellow);
+  font-family: var(--serif);
+  font-size: clamp(30px, 12vw, 180px);
+  line-height: .98;
+  letter-spacing: -.035em;
+  white-space: nowrap;
+}
+.psychotherapy-audiences {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(10px, 1.6svh, 18px);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.psychotherapy-audience {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 2vw, 30px);
+  width: 100%;
+  font-family: var(--serif);
+  font-size: clamp(28px, 3.3vw, 48px);
+  line-height: 1.2;
+  letter-spacing: -.02em;
+}
+.psychotherapy-audience-0 { justify-content: flex-start; }
+.psychotherapy-audience-1 { justify-content: flex-start; }
+.psychotherapy-audience-2 { justify-content: flex-start; }
+.psychotherapy-section .psychotherapy-cta { text-align: left; }
+.psychotherapy-line {
+  flex: 0 0 clamp(32px, 6vw, 86px);
+  height: 1px;
+  background: var(--blue);
+  transform-origin: left;
+}
+
+/* Sem a melhoria de movimento, todo o conteúdo já fica disponível. */
+.offering-motion .psychotherapy-intro { height: 250svh; }
+.offering-motion .psychotherapy-stage { position: sticky; top: 0; }
+.offering-motion .psychotherapy-step {
+  opacity: var(--step-opacity, 0);
+  transform: translateY(var(--step-y, 22px));
+}
+.offering-motion .psychotherapy-line { transform: scaleX(var(--step-line, 0)); }
+
+@media (min-width: 1600px) {
+  .psychotherapy-heading h2 { font-size: 180px; }
+}
+
+@media (max-width: 760px), (max-width: 960px) and (max-height: 500px) {
+  .offering-motion .profile-section { position: relative; top: auto; }
+  .psychotherapy-section { border-radius: 18px 18px 0 0; }
+  .psychotherapy-intro, .offering-motion .psychotherapy-intro { height: auto; min-height: 0; }
+  .psychotherapy-stage, .offering-motion .psychotherapy-stage { position: relative; top: auto; }
+  .opening-narrative .psychotherapy-inner { min-height: 0; padding-block: 64px; }
+  .psychotherapy-heading { margin-bottom: 32px; }
+  .psychotherapy-introduction { font-size: 16px; margin-bottom: 16px; }
+  .psychotherapy-heading h2 { max-width: 100%; font-size: clamp(34px, 8.8vw, 42px); line-height: 1.1; white-space: normal; overflow-wrap: break-word; }
+  .psychotherapy-audiences { gap: 26px; }
+  .psychotherapy-audience { justify-content: flex-start; gap: 14px; font-size: clamp(26px, 6.7vw, 32px); line-height: 1.25; }
+  .psychotherapy-line { flex-basis: 28px; }
+  .offering-motion .psychotherapy-step { opacity: 1; transform: none; }
+  .offering-motion .psychotherapy-line { transform: none; }
+  .opening-narrative .psychotherapy-section .psychotherapy-cta { margin-top: 36px; opacity: 1; transform: none; }
+  .psychotherapy-cta .appointment-button { width: min(100%, 360px); min-height: 52px; font-size: 16px; }
+}
+
+@media (max-height: 600px) {
+  .psychotherapy-inner { padding-block: 104px 44px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .offering-motion .profile-section { position: relative; top: auto; }
+  .offering-motion .psychotherapy-intro { height: auto; }
+  .offering-motion .psychotherapy-stage { position: relative; }
+  .offering-motion .psychotherapy-step { opacity: 1; transform: none; }
+  .offering-motion .psychotherapy-line { transform: none; }
+}

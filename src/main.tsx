@@ -1,0 +1,23 @@
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import App from './App';
+import './styles.css';
+import './first-fold.css';
+import './opening-narrative.css';
+import './psychotherapy-offer.css';
+import './clinical-journey.css';
+import './closing-sections.css';
+import './professional-footer.css';
+import './feedbacks.css';
+import './location.css';
+import './contact-ui.css';
+import './mobile.css';
+import './layout-system.css';
+import './about-photos.css';
+import './contact-form.css';
+import './whatsapp-widget.css';
+
+const root = document.getElementById('root')!;
+const app = <React.StrictMode><App /></React.StrictMode>;
+if (root.hasChildNodes()) ReactDOM.hydrateRoot(root, app);
+else ReactDOM.createRoot(root).render(app);

@@ -1,0 +1,15 @@
+﻿{
+  "input": "site-foto-geane-secao-1.png",
+  "output": "public/images/desktop/hero-3840.webp",
+  "width": 3840,
+  "height": 1920,
+  "sourceSha256": "c5b2bc2d61d4cdd4eb62b6553fd937b42d911a114322029e47a26bc64fdd2818",
+  "outputSha256": "f474fd0a3df2c7184a31b463007d5e4852c333d25395c2f4293138311efc395f",
+  "originalBytes": 3641151,
+  "optimizedBytes": 1253762,
+  "savedBytes": 2387389,
+  "savedPercent": 65.57,
+  "originalRGBASha256": "1a92e636eb51dd0f7caf69d55128d7e1b57700563ccd32389aaa0f4bc4f747ac",
+  "optimizedRGBASha256": "1a92e636eb51dd0f7caf69d55128d7e1b57700563ccd32389aaa0f4bc4f747ac",
+  "decodedPixelsIdentical": true
+}

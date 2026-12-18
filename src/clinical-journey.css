@@ -1,0 +1,92 @@
+/* Lista editorial: o destaque acompanha a leitura, sem controles ou falsos links. */
+.specialties-section { position: relative; padding-block: clamp(88px, 9vw, 144px) clamp(96px, 10vw, 160px); background: #fff; color: #1d1d1d; }
+.specialties-heading { max-width: 900px; margin-bottom: clamp(48px, 6vw, 88px); }
+.specialties-heading .eyebrow { color: #5f4a8b; font-size: 13px; }
+.specialties-heading h2 { color: #5f4a8b; font-size: clamp(52px, 6vw, 88px); line-height: 1.04; text-wrap: balance; }
+.specialties-heading > p:last-child { max-width: 520px; margin: 26px 0 0; font-size: 16px; line-height: 1.8; color: rgb(29 29 29 / 72%); }
+.specialties-list { list-style: none; margin: 0; padding: 0; }
+.specialties-row { position: relative; padding: clamp(30px, 4vw, 54px) 12px clamp(30px, 4vw, 54px) 0; border-bottom: 1px solid rgb(95 74 139 / 20%); }
+.specialties-row:first-child { border-top: 1px solid rgb(95 74 139 / 20%); }
+.specialties-row::after { content: ''; position: absolute; bottom: -1px; left: 0; height: 1px; width: 100%; background: #5f4a8b; transform: scaleX(0); transform-origin: left; transition: transform .7s var(--ease); }
+.specialties-name { color: #5f4a8b; font-family: var(--serif); font-size: clamp(48px, 6.5vw, 98px); line-height: 1.08; letter-spacing: -.035em; transition: color .55s var(--ease), transform .7s var(--ease); }
+.specialties-enhanced .specialties-name { color: #8d829f; }
+.specialties-enhanced .specialties-active .specialties-name { color: #5f4a8b; transform: translateX(8px); }
+.specialties-active::after { transform: scaleX(1); }
+
+/* O scroll permanece nativo; o trilho horizontal só é ativado onde cabe com conforto. */
+.care-section { background: #fff; color: #1d1d1d; padding-bottom: clamp(40px, 4.5vw, 72px); }
+.care-layout { max-width: 1280px; }
+.care-heading { max-width: 800px; margin-inline: auto; text-align: center; transition: opacity .7s var(--ease), transform .7s var(--ease); }
+.care-heading .eyebrow { color: #5f4a8b; font-size: 12px; letter-spacing: .1em; margin-bottom: 16px; }
+.care-heading h2 { color: #5f4a8b; font-size: clamp(52px, 5vw, 76px); line-height: 1.05; text-wrap: balance; }
+.care-heading > p:last-child { max-width: 740px; margin: 22px auto 0; font-size: 16px; line-height: 1.85; color: rgb(29 29 29 / 72%); }
+.care-intro-enhanced:not(.care-intro-visible) .care-heading { opacity: 0; transform: translateY(14px); }
+.care-window { margin-top: clamp(48px, 5vw, 72px); }
+.care-flow { --care-rail-start: 27px; --care-rail-length: calc(100% - 180px); position: relative; list-style: none; max-width: 720px; margin: 0 auto; padding: 0; }
+.care-flow::before, .care-flow::after { content: ''; position: absolute; left: 7px; top: var(--care-rail-start); width: 1px; height: var(--care-rail-length); pointer-events: none; background: #5f4a8b; }
+.care-flow::before { opacity: .18; }
+.care-flow::after { transform-origin: top; transform: scaleY(var(--care-rail-progress, 1)); }
+.care-step { position: relative; display: grid; grid-template-columns: 15px minmax(0, 1fr); column-gap: 30px; align-items: start; padding-bottom: 48px; }
+.care-step:last-child { padding-bottom: 0; }
+.care-marker { position: relative; z-index: 1; display: block; width: 15px; height: 15px; margin-top: 19px; border: 1px solid #5f4a8b; border-radius: 50%; background: #fff; box-shadow: 0 0 0 7px #fff; transition: background .5s, box-shadow .5s, transform .5s var(--ease); }
+.care-number { display: block; margin-bottom: 16px; color: #5f4a8b; font-family: var(--serif); font-size: 48px; line-height: 1.1; letter-spacing: -.04em; }
+.care-step-copy { min-width: 0; transition: opacity .65s var(--ease), transform .65s var(--ease); }
+.care-step-copy h3 { margin: 0 0 14px; color: #5f4a8b; font-size: clamp(29px, 3vw, 36px); line-height: 1.15; letter-spacing: -.02em; text-wrap: balance; }
+.care-step-copy p { margin: 0; font-size: 16px; line-height: 1.8; color: rgb(29 29 29 / 72%); }
+.care-step-reached .care-marker { background: #5f4a8b; }
+
+/* A área de recorte pertence ao trilho, nunca à página nem ao ancestral sticky. */
+.care-horizontal { min-height: calc(100svh + var(--care-scroll-distance, 0px)); padding-bottom: 0; }
+.care-horizontal .care-sticky { position: sticky; top: 0; display: flex; align-items: center; min-height: 100svh; padding-block: 90px 40px; }
+.care-horizontal .care-window { overflow: clip; padding-block: 8px 12px; margin-top: 44px; }
+.care-horizontal .care-flow { display: grid; grid-template-columns: repeat(6, 300px); column-gap: 56px; width: 2080px; max-width: none; margin: 0; transform: translateX(var(--care-travel, 0px)); will-change: transform; }
+.care-horizontal .care-flow::before, .care-horizontal .care-flow::after { left: var(--care-rail-start); top: 95px; width: var(--care-rail-length); height: 1px; }
+.care-horizontal .care-flow::after { transform-origin: left; transform: scaleX(var(--care-rail-progress, 0)); }
+.care-horizontal .care-step { display: block; padding: 0 12px 0 0; }
+.care-horizontal .care-number { font-size: 64px; line-height: 1; margin-bottom: 56px; }
+.care-horizontal .care-marker { position: absolute; left: 0; top: 88px; margin: 0; }
+.care-horizontal .care-step-copy { opacity: .5; }
+.care-horizontal .care-step:not(.care-step-reached) .care-step-copy { opacity: .15; transform: translateX(14px); }
+.care-horizontal .care-step-active .care-step-copy { opacity: 1; transform: none; }
+.care-horizontal .care-step-active .care-marker { background: #feffaf; box-shadow: 0 0 0 7px #fff, 0 0 0 8px rgb(95 74 139 / 14%); transform: scale(1.08); }
+.care-horizontal .care-step-copy h3 { font-size: 33px; }
+
+@media (max-width: 760px) {
+  .specialties-section { padding-block: 64px 68px; }
+  .specialties-heading { margin-bottom: 32px; }
+  .specialties-heading .eyebrow { font-size: 12px; margin-bottom: 16px; }
+  .specialties-heading h2 { max-width: 520px; font-size: clamp(36px, 8.5vw, 44px); line-height: 1.1; }
+  .specialties-heading > p:last-child { margin-top: 20px; font-size: 16px; line-height: 1.75; }
+  .specialties-row { padding: 24px 8px 24px 0; }
+  .specialties-name { font-size: clamp(34px, 8.3vw, 40px); line-height: 1.15; letter-spacing: -.025em; overflow-wrap: break-word; }
+  .specialties-enhanced .specialties-active .specialties-name { transform: translateX(3px); }
+  .care-section { padding-bottom: 20px; }
+  .care-heading h2 { font-size: clamp(36px, 8.5vw, 44px); line-height: 1.1; }
+  .care-heading .eyebrow { font-size: 12px; line-height: 1.7; letter-spacing: .07em; }
+  .care-heading > p:last-child { margin-top: 20px; font-size: 16px; line-height: 1.75; }
+  .care-window { margin-top: 36px; }
+  .care-step { column-gap: 20px; padding-bottom: 36px; }
+  .care-number { font-size: 42px; margin-bottom: 10px; }
+  .care-marker { margin-top: 16px; }
+  .care-step-copy h3 { margin-bottom: 12px; font-size: clamp(27px, 6.5vw, 30px); line-height: 1.2; text-wrap: pretty; overflow-wrap: break-word; }
+  .care-step-copy p { font-size: 16px; line-height: 1.75; }
+}
+@media (max-width: 480px) {
+  .specialties-section { padding-block: 56px 64px; }
+  .specialties-row { padding-block: 22px; }
+  .care-heading { text-align: left; }
+  .care-heading > p:last-child { margin-inline: 0; }
+  .care-flow { margin: 0; }
+}
+@media (max-width: 360px) {
+  .specialties-name { font-size: 34px; }
+  .care-step { column-gap: 16px; }
+  .care-step-copy h3 { font-size: 27px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .specialties-row::after, .specialties-name, .care-heading, .care-step-copy, .care-marker { transition: none; }
+  .specialties-row .specialties-name { transform: none !important; }
+  .care-section { min-height: 0; }
+  .care-intro-enhanced .care-heading { opacity: 1; transform: none; }
+  .care-flow::after { transform: scaleY(1); }
+}

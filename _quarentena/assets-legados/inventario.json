@@ -1,0 +1,32 @@
+﻿[
+    {
+        "original":  "header-image-geane.png",
+        "quarantine":  "_quarentena/assets-legados/header-image-geane.png",
+        "bytes":  7987504,
+        "sha256":  "81c9e4324680a5658ddd04e315830af67646a18f89f4d63d9a725a321bea3f90"
+    },
+    {
+        "original":  "public/images/header/geane-480.webp",
+        "quarantine":  "_quarentena/assets-legados/public/images/header/geane-480.webp",
+        "bytes":  17014,
+        "sha256":  "7df8407a96f0af15bc1ea3d6e4112b4eb843db3fa706dc6d205724abe7b61fd0"
+    },
+    {
+        "original":  "public/images/header/geane-800.webp",
+        "quarantine":  "_quarentena/assets-legados/public/images/header/geane-800.webp",
+        "bytes":  47160,
+        "sha256":  "2a32b4c796b59ffce67d9b590eee12d0ec0f69b8f92aa3024879e3de7036e7c4"
+    },
+    {
+        "original":  "public/images/header/geane-1200.webp",
+        "quarantine":  "_quarentena/assets-legados/public/images/header/geane-1200.webp",
+        "bytes":  104578,
+        "sha256":  "cc8ea0455aa920b874d7ea7fb8fbe8a30f0b8d2f0a2b66537a8ee40dcaad5fb7"
+    },
+    {
+        "original":  "public/images/header/geane-1800.webp",
+        "quarantine":  "_quarentena/assets-legados/public/images/header/geane-1800.webp",
+        "bytes":  193466,
+        "sha256":  "e26686cc855ce323420e4aea447b1b85800561e60f1c20e34c560163c0867b70"
+    }
+]

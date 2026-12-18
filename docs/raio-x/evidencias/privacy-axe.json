@@ -1,0 +1,105 @@
+{
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "route": "/politica-de-privacidade",
+  "scans": [
+    {
+      "stage": "fonts-ready-plus-1s",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": [
+            {
+              "target": [
+                ".professional-socials"
+              ],
+              "html": "<div class=\"professional-socials\" aria-label=\"Plataformas profissionais\">",
+              "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute.",
+              "any": []
+            }
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".desktop-nav > .header-contact[target=\"_blank\"][rel=\"noopener noreferrer\"]"
+              ],
+              "html": "<a class=\"header-contact\" href=\"https://wa.me/5548996154359?text=Ol%C3%A1%2C%20Geane!%20Conheci%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20atendimentos.\" target=\"_blank\" rel=\"noopener noreferrer\">Entre em contato</a>",
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "10.5pt (14px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgGradient",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "message": "Element's background color could not be determined due to a background gradient"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "fonts-ready-plus-3s",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": [
+            {
+              "target": [
+                ".professional-socials"
+              ],
+              "html": "<div class=\"professional-socials\" aria-label=\"Plataformas profissionais\">",
+              "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute.",
+              "any": []
+            }
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".desktop-nav > .header-contact[target=\"_blank\"][rel=\"noopener noreferrer\"]"
+              ],
+              "html": "<a class=\"header-contact\" href=\"https://wa.me/5548996154359?text=Ol%C3%A1%2C%20Geane!%20Conheci%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20atendimentos.\" target=\"_blank\" rel=\"noopener noreferrer\">Entre em contato</a>",
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient",
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "10.5pt (14px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgGradient",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "message": "Element's background color could not be determined due to a background gradient"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "revealElements": 0,
+  "header": {
+    "opacity": "1",
+    "animationName": "header-arrive",
+    "animationDuration": "0.55s",
+    "animationDelay": "0.08s",
+    "background": "rgba(45, 31, 61, 0.68)"
+  }
+}

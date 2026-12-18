@@ -1,0 +1,47 @@
+.professional-footer { background: #1d1d1d; color: #fff; padding-block: clamp(4rem, 6vw, 6rem) 1.75rem; }
+.professional-footer-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--layout-gap, 3rem); padding-bottom: clamp(2.5rem, 5vw, 4rem); }
+.professional-footer-brand { grid-column: span 3; min-width: 0; }
+.professional-footer-brand > a { display: inline-flex; font-family: var(--serif); font-size: clamp(2rem, 2.8vw, 2.75rem); line-height: 1.1; letter-spacing: -.03em; }
+.professional-footer p { font-size: .875rem; line-height: 1.8; color: rgb(255 255 255 / 78%); margin: 0; }
+.professional-footer .professional-registration { color: #feffaf; margin-block: 1rem 0; font-size: .8125rem; }
+.professional-footer-column { display: flex; flex-direction: column; align-items: flex-start; gap: .75rem; min-width: 0; }
+.professional-footer-social-column { grid-column: span 4; }
+.professional-footer-contact { grid-column: span 5; }
+.professional-footer-column h2 { color: #fff; font-family: Inter, Arial, sans-serif; font-size: .875rem; line-height: 1.6; letter-spacing: 0; font-weight: 500; margin: 0 0 .5rem; }
+.professional-socials { display: flex; align-items: center; flex-wrap: wrap; gap: .625rem; }
+.professional-footer .professional-social { display: inline-flex; align-items: center; justify-content: center; width: 3rem; height: 3rem; flex: 0 0 3rem; min-height: 3rem; border: 1px solid rgb(255 255 255 / 28%); border-radius: 50%; color: #fff; transition: background .25s var(--ease), border-color .25s var(--ease), transform .25s var(--ease); }
+.professional-footer a.professional-social:hover { color: #fff; background: rgb(255 255 255 / 10%); border-color: rgb(255 255 255 / 65%); transform: translateY(-2px); }
+.professional-social-lattes img { display: block; object-fit: contain; width: 2.375rem; height: 1.125rem; }
+.professional-social-pending { border-style: dashed !important; cursor: default; }
+.professional-footer-details { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; margin: 0; }
+.professional-footer-details > div { min-width: 0; }
+.professional-footer-details dt { color: rgb(255 255 255 / 58%); font-size: .75rem; line-height: 1.6; margin-bottom: .25rem; }
+.professional-footer-details dd { margin: 0; color: rgb(255 255 255 / 85%); font-size: .875rem; line-height: 1.75; overflow-wrap: anywhere; }
+.professional-footer-details a { display: inline-flex; align-items: center; min-height: 2rem; padding-block: .125rem; transition: color .25s; }
+.professional-footer a:hover { color: #feffaf; }
+.professional-footer :focus-visible { outline-color: #feffaf; }
+.professional-footer-bottom { border-top: 1px solid rgb(255 255 255 / 20%); display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; padding-top: 1.5rem; color: rgb(255 255 255 / 72%); }
+.professional-footer-bottom small, .professional-footer-bottom span, .professional-footer-bottom a { font-size: .75rem; line-height: 1.7; }
+.professional-footer-bottom span { margin-left: auto; }
+.professional-footer-bottom a { display: inline-flex; min-height: 2.75rem; align-items: center; padding-block: .5rem; }
+.anchor-alias { position: absolute; top: 0; left: 0; width: 1px; height: 1px; pointer-events: none; }
+@media (max-width: 1100px) {
+  .professional-footer-brand { grid-column: 1 / -1; }
+  .professional-footer-social-column, .professional-footer-contact { grid-column: span 6; }
+}
+@media (max-width: 760px) {
+  .professional-footer-grid { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  .professional-footer-brand, .professional-footer-social-column, .professional-footer-contact { grid-column: 1; }
+  .professional-footer-brand > a { min-height: 2.75rem; font-size: clamp(2.125rem, 7vw, 2.75rem); align-items: center; }
+  .professional-footer .professional-registration { margin-top: .75rem; font-size: .875rem; }
+  .professional-footer-column h2 { font-size: .9375rem; }
+  .professional-footer-details { gap: .875rem; }
+  .professional-footer-details dd { font-size: 1rem; }
+  .professional-footer-details a { min-height: 2.75rem; }
+  .professional-footer-bottom { align-items: flex-start; flex-direction: column; gap: .5rem; }
+  .professional-footer-bottom span { margin-left: 0; }
+  .professional-footer-bottom a { font-size: .875rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .professional-footer a.professional-social:hover { transform: none; }
+}

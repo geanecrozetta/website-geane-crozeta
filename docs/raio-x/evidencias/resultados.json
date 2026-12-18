@@ -1,0 +1,626 @@
+{
+  "date": "2026-12-15",
+  "lighthouse": [
+    {
+      "stage": "before",
+      "profile": "mobile",
+      "version": "13.8.0",
+      "fetchedAt": "2026-12-15T12:25:08.165Z",
+      "scores": {
+        "performance": 96,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "LCPms": 2119.4999066938935,
+      "CLS": 0,
+      "runtimeError": null,
+      "warnings": [
+        "The tested device appears to have a slower CPU than  Lighthouse expects. This can negatively affect your performance score. Learn more about [calibrating an appropriate CPU slowdown multiplier](https://github.com/GoogleChrome/lighthouse/blob/main/docs/throttling.md#cpu-throttling)."
+      ]
+    },
+    {
+      "stage": "before",
+      "profile": "desktop",
+      "version": "13.8.0",
+      "fetchedAt": "2026-12-15T12:25:08.166Z",
+      "scores": {
+        "performance": 80,
+        "accessibility": 97,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "LCPms": 3585.4724108571936,
+      "CLS": 0,
+      "runtimeError": null,
+      "warnings": []
+    },
+    {
+      "stage": "after",
+      "profile": "mobile",
+      "version": "13.8.0",
+      "fetchedAt": "2026-12-15T12:30:15.243Z",
+      "scores": {
+        "performance": 97,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "LCPms": 2261.3689896682013,
+      "CLS": 0,
+      "runtimeError": null,
+      "warnings": []
+    },
+    {
+      "stage": "after",
+      "profile": "desktop",
+      "version": "13.8.0",
+      "fetchedAt": "2026-12-15T12:30:15.246Z",
+      "scores": {
+        "performance": 94,
+        "accessibility": 97,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "LCPms": 1661.0550248925415,
+      "CLS": 0,
+      "runtimeError": null,
+      "warnings": []
+    },
+    {
+      "stage": "final",
+      "profile": "mobile",
+      "version": "13.8.0",
+      "fetchedAt": "2026-12-15T12:35:51.002Z",
+      "scores": {
+        "performance": 98,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "LCPms": 2266.6113,
+      "CLS": 0,
+      "runtimeError": null,
+      "warnings": []
+    },
+    {
+      "stage": "final",
+      "profile": "desktop",
+      "version": "13.8.0",
+      "fetchedAt": "2026-12-15T12:35:50.937Z",
+      "scores": {
+        "performance": 94,
+        "accessibility": 97,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "LCPms": 1669.7948000000001,
+      "CLS": 0,
+      "runtimeError": null,
+      "warnings": []
+    }
+  ],
+  "browser": {
+    "before": {
+      "browser": "159.0.4402.55",
+      "widths": [
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4180/images/mobile/hero-900.webp?v=blazer-c5b2bc2d"
+        },
+        {
+          "width": 360,
+          "scrollWidth": 360,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4180/images/mobile/hero-900.webp?v=blazer-c5b2bc2d"
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4180/images/mobile/hero-900.webp?v=blazer-c5b2bc2d"
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4180/images/mobile/hero-900.webp?v=blazer-c5b2bc2d"
+        },
+        {
+          "width": 412,
+          "scrollWidth": 412,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4180/images/mobile/hero-900.webp?v=blazer-c5b2bc2d"
+        },
+        {
+          "width": 430,
+          "scrollWidth": 430,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4180/images/mobile/hero-1600.webp?v=blazer-c5b2bc2d"
+        },
+        {
+          "width": 760,
+          "scrollWidth": 760,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4180/images/mobile/hero-1600.webp?v=blazer-c5b2bc2d"
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4180/assets/site-foto-geane-secao-1-BJlWz0jG.png"
+        },
+        {
+          "width": 960,
+          "scrollWidth": 960,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4180/assets/site-foto-geane-secao-1-BJlWz0jG.png"
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4180/assets/site-foto-geane-secao-1-BJlWz0jG.png"
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4180/assets/site-foto-geane-secao-1-BJlWz0jG.png"
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4180/assets/site-foto-geane-secao-1-BJlWz0jG.png"
+        },
+        {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4180/assets/site-foto-geane-secao-1-BJlWz0jG.png"
+        }
+      ],
+      "interactions": {
+        "menuOpen": "true",
+        "menuEscape": true,
+        "menuAnchor": {
+          "hash": "#sobre",
+          "expanded": "false"
+        },
+        "faqOpen": "true",
+        "faqClose": "false",
+        "carousel": {
+          "first": "Júlia Z",
+          "next": "Luciana Luna",
+          "back": "Júlia Z",
+          "slides": 9
+        },
+        "phone": "(11) 98765-4321",
+        "fieldValidation": "true",
+        "otherField": true,
+        "submitDisabled": true,
+        "reducedMotion": "opening-narrative",
+        "landscapeOverflow": false,
+        "privacy": {
+          "title": "Política de Privacidade de Geane Crozeta",
+          "h1": 1
+        },
+        "keyboardFirstFocus": "skip-link",
+        "skipLink": "conteudo",
+        "localLinks": [
+          "/politica-de-privacidade"
+        ]
+      },
+      "console": [],
+      "requestFailures": [
+        {
+          "url": "http://127.0.0.1:4180/images/geane-sobre-formatura-400.webp",
+          "error": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4180/images/geane-sobre-retrato-480.webp",
+          "error": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4180/images/geane-sobre-sentada-720.webp",
+          "error": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
+          "error": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        }
+      ],
+      "axe": [
+        {
+          "width": 390,
+          "route": "/",
+          "violations": [
+            {
+              "id": "landmark-unique",
+              "impact": "moderate",
+              "targets": [
+                [
+                  "#feedbacks"
+                ]
+              ]
+            },
+            {
+              "id": "region",
+              "impact": "moderate",
+              "targets": [
+                [
+                  ".whatsapp-widget"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "route": "/",
+          "violations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  ".care-step.care-step-reached:nth-child(4) > .care-step-copy > .care-number"
+                ],
+                [
+                  ".care-step.care-step-reached:nth-child(4) > .care-step-copy > h3"
+                ],
+                [
+                  ".care-step.care-step-reached:nth-child(4) > .care-step-copy > p"
+                ],
+                [
+                  ".care-step.care-step-reached:nth-child(5) > .care-step-copy > .care-number"
+                ],
+                [
+                  ".care-step.care-step-reached:nth-child(5) > .care-step-copy > p"
+                ],
+                [
+                  "#qa-trigger-0 > .qa-number"
+                ],
+                [
+                  "#qa-trigger-1 > .qa-number"
+                ],
+                [
+                  "#qa-trigger-2 > .qa-number"
+                ],
+                [
+                  "#qa-trigger-3 > .qa-number"
+                ],
+                [
+                  "#qa-trigger-4 > .qa-number"
+                ],
+                [
+                  "#qa-trigger-5 > .qa-number"
+                ],
+                [
+                  "#qa-trigger-6 > .qa-number"
+                ],
+                [
+                  "#qa-trigger-7 > .qa-number"
+                ]
+              ]
+            },
+            {
+              "id": "landmark-unique",
+              "impact": "moderate",
+              "targets": [
+                [
+                  "#feedbacks"
+                ]
+              ]
+            },
+            {
+              "id": "region",
+              "impact": "moderate",
+              "targets": [
+                [
+                  ".whatsapp-widget"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "route": "/politica-de-privacidade",
+          "violations": [
+            {
+              "id": "region",
+              "impact": "moderate",
+              "targets": [
+                [
+                  ".whatsapp-widget"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "after": {
+      "browser": "159.0.4402.55",
+      "widths": [
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4181/images/mobile/hero-900.webp?v=blazer-c5b2bc2d"
+        },
+        {
+          "width": 360,
+          "scrollWidth": 360,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4181/images/mobile/hero-900.webp?v=blazer-c5b2bc2d"
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4181/images/mobile/hero-900.webp?v=blazer-c5b2bc2d"
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4181/images/mobile/hero-900.webp?v=blazer-c5b2bc2d"
+        },
+        {
+          "width": 412,
+          "scrollWidth": 412,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4181/images/mobile/hero-900.webp?v=blazer-c5b2bc2d"
+        },
+        {
+          "width": 430,
+          "scrollWidth": 430,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4181/images/mobile/hero-1600.webp?v=blazer-c5b2bc2d"
+        },
+        {
+          "width": 760,
+          "scrollWidth": 760,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4181/images/mobile/hero-1600.webp?v=blazer-c5b2bc2d"
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4181/images/desktop/hero-3840.webp?v=c5b2bc2d"
+        },
+        {
+          "width": 960,
+          "scrollWidth": 960,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4181/images/desktop/hero-3840.webp?v=c5b2bc2d"
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4181/images/desktop/hero-3840.webp?v=c5b2bc2d"
+        },
+        {
+          "width": 1280,
+          "scrollWidth": 1280,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4181/images/desktop/hero-3840.webp?v=c5b2bc2d"
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4181/images/desktop/hero-3840.webp?v=c5b2bc2d"
+        },
+        {
+          "width": 1920,
+          "scrollWidth": 1920,
+          "overflowPositions": [],
+          "brokenImages": [],
+          "hero": "http://127.0.0.1:4181/images/desktop/hero-3840.webp?v=c5b2bc2d"
+        }
+      ],
+      "interactions": {
+        "menuOpen": "true",
+        "menuEscape": true,
+        "menuAnchor": {
+          "hash": "#sobre",
+          "expanded": "false"
+        },
+        "faqOpen": "true",
+        "faqClose": "false",
+        "carousel": {
+          "first": "Júlia Z",
+          "next": "Luciana Luna",
+          "back": "Júlia Z",
+          "slides": 9
+        },
+        "phone": "(11) 98765-4321",
+        "fieldValidation": "true",
+        "otherField": true,
+        "submitDisabled": true,
+        "reducedMotion": "opening-narrative",
+        "landscapeOverflow": false,
+        "privacy": {
+          "title": "Política de Privacidade de Geane Crozeta",
+          "h1": 1
+        },
+        "keyboardFirstFocus": "skip-link",
+        "skipLink": "conteudo",
+        "localLinks": [
+          "/politica-de-privacidade"
+        ]
+      },
+      "console": [],
+      "requestFailures": [
+        {
+          "url": "http://127.0.0.1:4181/images/geane-sobre-retrato-480.webp",
+          "error": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:4181/images/geane-sobre-sentada-720.webp",
+          "error": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        }
+      ],
+      "axe": [
+        {
+          "width": 390,
+          "route": "/",
+          "violations": [
+            {
+              "id": "landmark-unique",
+              "impact": "moderate",
+              "targets": [
+                [
+                  "#feedbacks"
+                ]
+              ]
+            },
+            {
+              "id": "region",
+              "impact": "moderate",
+              "targets": [
+                [
+                  ".whatsapp-widget"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "route": "/",
+          "violations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  ".care-step.care-step-reached:nth-child(4) > .care-step-copy > .care-number"
+                ],
+                [
+                  ".care-step.care-step-reached:nth-child(4) > .care-step-copy > h3"
+                ],
+                [
+                  ".care-step.care-step-reached:nth-child(4) > .care-step-copy > p"
+                ],
+                [
+                  ".care-step.care-step-reached:nth-child(5) > .care-step-copy > .care-number"
+                ],
+                [
+                  ".care-step.care-step-reached:nth-child(5) > .care-step-copy > p"
+                ],
+                [
+                  "#qa-trigger-0 > .qa-number"
+                ],
+                [
+                  "#qa-trigger-1 > .qa-number"
+                ],
+                [
+                  "#qa-trigger-2 > .qa-number"
+                ],
+                [
+                  "#qa-trigger-3 > .qa-number"
+                ],
+                [
+                  "#qa-trigger-4 > .qa-number"
+                ],
+                [
+                  "#qa-trigger-5 > .qa-number"
+                ],
+                [
+                  "#qa-trigger-6 > .qa-number"
+                ],
+                [
+                  "#qa-trigger-7 > .qa-number"
+                ]
+              ]
+            },
+            {
+              "id": "landmark-unique",
+              "impact": "moderate",
+              "targets": [
+                [
+                  "#feedbacks"
+                ]
+              ]
+            },
+            {
+              "id": "region",
+              "impact": "moderate",
+              "targets": [
+                [
+                  ".whatsapp-widget"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "route": "/politica-de-privacidade",
+          "violations": [
+            {
+              "id": "region",
+              "impact": "moderate",
+              "targets": [
+                [
+                  ".whatsapp-widget"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Lighthouse final antes dos pequenos ajustes CSS para fonte ampliada, sem alteração da composição padrão.",
+    "Browser before/after são as rodadas por largura; correções semânticas e CSS posteriores têm retestes específicos.",
+    "Nenhum envio real de formulário e nenhuma publicação."
+  ]
+}

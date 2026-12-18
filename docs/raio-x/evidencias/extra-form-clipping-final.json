@@ -1,0 +1,105 @@
+{
+  "method": "Somente fonte raiz32px em contexto QA, sem editar app",
+  "results": [
+    {
+      "width": 320,
+      "clipped": [],
+      "privacyTargets": {
+        ".contact-form-privacy": [
+          {
+            "left": 77,
+            "right": 243,
+            "width": 166,
+            "parentLeft": 36,
+            "parentRight": 284,
+            "parentWidth": 248,
+            "exceedsParent": false
+          }
+        ],
+        ".contact-form-privacy > div": [
+          {
+            "left": 143,
+            "right": 243,
+            "width": 100,
+            "parentLeft": 77,
+            "parentRight": 243,
+            "parentWidth": 166,
+            "exceedsParent": false
+          }
+        ],
+        ".contact-form-privacy a": [
+          {
+            "left": 143,
+            "right": 243,
+            "width": 100,
+            "parentLeft": 143,
+            "parentRight": 243,
+            "parentWidth": 100,
+            "exceedsParent": false
+          }
+        ],
+        ".contact-form-privacy a svg": [
+          {
+            "left": 230,
+            "right": 243,
+            "width": 13,
+            "parentLeft": 143,
+            "parentRight": 243,
+            "parentWidth": 100,
+            "exceedsParent": false
+          }
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "clipped": [],
+      "privacyTargets": {
+        ".contact-form-privacy": [
+          {
+            "left": 81,
+            "right": 309,
+            "width": 228,
+            "parentLeft": 40,
+            "parentRight": 350,
+            "parentWidth": 310,
+            "exceedsParent": false
+          }
+        ],
+        ".contact-form-privacy > div": [
+          {
+            "left": 147,
+            "right": 309,
+            "width": 162,
+            "parentLeft": 81,
+            "parentRight": 309,
+            "parentWidth": 228,
+            "exceedsParent": false
+          }
+        ],
+        ".contact-form-privacy a": [
+          {
+            "left": 147,
+            "right": 309,
+            "width": 162,
+            "parentLeft": 147,
+            "parentRight": 309,
+            "parentWidth": 162,
+            "exceedsParent": false
+          }
+        ],
+        ".contact-form-privacy a svg": [
+          {
+            "left": 296,
+            "right": 309,
+            "width": 13,
+            "parentLeft": 147,
+            "parentRight": 309,
+            "parentWidth": 162,
+            "exceedsParent": false
+          }
+        ]
+      }
+    }
+  ]
+}

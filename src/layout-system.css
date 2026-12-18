@@ -1,0 +1,126 @@
+/* Shared layout contract. See docs/layout-system.md before changing these tokens. */
+:root {
+  --layout-max: 80rem;
+  --layout-gutter: clamp(1.125rem, 4.1667vw, 3.75rem);
+  --layout-gap: clamp(1.25rem, 3.3333vw, 3rem);
+  --layout-columns: 12;
+  --space-1: .25rem;
+  --space-2: .5rem;
+  --space-3: .75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-section: clamp(4rem, 8vw, 8rem);
+  --space-heading: clamp(1.5rem, 2.5vw, 2rem);
+  --radius-panel: .5rem;
+  --shell: var(--layout-max);
+}
+
+.section-shell,
+.hero .hero-grid {
+  width: min(var(--layout-max), calc(100% - var(--layout-gutter) * 2));
+  max-width: var(--layout-max);
+  margin-inline: auto;
+  min-width: 0;
+}
+
+.layout-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--layout-columns), minmax(0, 1fr));
+  gap: var(--layout-gap);
+}
+.layout-grid > *, .profile-grid > *, .closing-faq-layout > * { min-width: 0; }
+
+/* The floating navigation has an inset surface; its content shares the shell. */
+.header {
+  --header-inset: 1.5rem;
+  width: min(calc(var(--layout-max) + var(--header-inset) * 2), calc(100% - var(--layout-gutter) * 2 + var(--header-inset) * 2));
+}
+.header .header-inner { padding-inline: var(--header-inset); min-width: 0; }
+.hero h1 { margin-left: 0; }
+
+.journey-section,
+.profile-section,
+.specialties-section,
+.closing-faq,
+.feedbacks-section,
+.location-section,
+.final-ct { padding-block: var(--space-section); }
+
+.profile-grid,
+.closing-faq-layout {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--layout-gap);
+}
+.profile-visual, .profile-copy { grid-column: span 6; }
+.closing-faq-intro { grid-column: span 5; }
+.qa-list { grid-column: span 7; }
+
+.profile-copy .eyebrow,
+.journey-heading .eyebrow,
+.specialties-heading .eyebrow,
+.closing-faq-intro .eyebrow { margin-bottom: var(--space-6); }
+.profile-title { margin-bottom: var(--space-heading); }
+.profile-paragraphs p { margin-bottom: var(--space-5); }
+.closing-faq-intro > p:last-child,
+.specialties-heading > p:last-child { margin-top: var(--space-heading); }
+.specialties-heading { margin-bottom: var(--space-12); }
+.profile-actions { gap: var(--space-4); margin-top: var(--space-heading); }
+.qa-panel a { display: inline-flex; min-height: 2.75rem; align-items: center; color: var(--purple); text-decoration: underline; text-underline-offset: .25em; }
+.care-section { padding-bottom: var(--space-section); }
+.care-horizontal { padding-bottom: 0; }
+.care-layout { max-width: var(--layout-max); }
+.opening-narrative .manifesto-stage { padding-inline: var(--layout-gutter); }
+.manifesto-title { max-width: min(70rem, var(--layout-max)); margin-inline: auto; }
+
+/* Components own their internal padding; their outside edges always use the shell. */
+.feedbacks-carousel { max-width: min(65rem, 100%); }
+.privacy-page-layout { gap: var(--layout-gap); }
+.final-ct { min-height: 0; }
+.final-ct-heading { max-width: 56rem; margin-bottom: var(--space-12); }
+.final-ct h2 { font-size: clamp(3rem, 6.5vw, 6rem); }
+.final-ct-description { max-width: 40rem; margin: var(--space-heading) 0 0; }
+.final-ct .final-ct-art { opacity: .14; }
+
+@media (min-width: 761px) and (max-width: 960px) {
+  .header { --header-inset: 1rem; }
+}
+
+@media (max-width: 960px) {
+  .profile-visual, .profile-copy { grid-column: 1 / -1; }
+  .profile-grid { row-gap: var(--space-12); }
+  .closing-faq-intro { grid-column: span 5; }
+  .qa-list { grid-column: span 7; }
+}
+
+@media (max-width: 760px) {
+  :root {
+    --layout-gutter: max(1.25rem, env(safe-area-inset-left), env(safe-area-inset-right));
+    --layout-columns: 4;
+    --layout-gap: 1.5rem;
+    --space-section: 4rem;
+  }
+  .header { --header-inset: .875rem; width: calc(100% - var(--layout-gutter) * 2); }
+  .header .header-inner { padding-inline: var(--header-inset); }
+  .header .mobile-nav { max-height: calc(100dvh - 6.5rem - env(safe-area-inset-bottom)); }
+  .profile-grid, .closing-faq-layout { grid-template-columns: minmax(0, 1fr); gap: var(--space-8); }
+  .profile-visual, .profile-copy, .closing-faq-intro, .qa-list { grid-column: 1 / -1; }
+  .profile-actions { gap: var(--space-6); }
+  .profile-copy .eyebrow, .journey-heading .eyebrow, .specialties-heading .eyebrow, .closing-faq-intro .eyebrow { margin-bottom: var(--space-4); }
+  .final-ct-heading { margin-bottom: var(--space-8); }
+  .final-ct h2 { font-size: clamp(2.375rem, 9.2vw, 3rem); }
+  .specialties-heading { margin-bottom: var(--space-8); }
+}
+
+@media (max-width: 360px) {
+  :root { --layout-gutter: max(1.125rem, env(safe-area-inset-left), env(safe-area-inset-right)); }
+}
+
+@media (min-width: 600px) and (max-width: 960px) and (max-height: 500px) {
+  .closing-faq-layout { grid-template-columns: minmax(0, 1fr); }
+  .closing-faq-intro, .qa-list { grid-column: 1 / -1; }
+}

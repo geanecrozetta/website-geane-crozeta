@@ -1,0 +1,171 @@
+{
+  "assets": [
+    {
+      "file": "dist/index.html",
+      "url": "/fonts/instrument-serif-regular.woff2",
+      "exists": true
+    },
+    {
+      "file": "dist/index.html",
+      "url": "/fonts/instrument-serif-italic.woff2",
+      "exists": true
+    },
+    {
+      "file": "dist/index.html",
+      "url": "/assets/index-DihJjoFv.js",
+      "exists": true
+    },
+    {
+      "file": "dist/index.html",
+      "url": "/assets/index-BANSPZHe.css",
+      "exists": true
+    },
+    {
+      "file": "dist/index.html",
+      "url": "/brand/whatsapp-white.svg",
+      "exists": true
+    },
+    {
+      "file": "dist/index.html",
+      "url": "/assets/site-foto-geane-secao-1-BJlWz0jG.png",
+      "exists": true
+    },
+    {
+      "file": "dist/index.html",
+      "url": "/assets/image-geane-1-CmxwL-Mr.png",
+      "exists": true
+    },
+    {
+      "file": "dist/index.html",
+      "url": "/assets/image-geane-2-Bw9r2fUY.png",
+      "exists": true
+    },
+    {
+      "file": "dist/index.html",
+      "url": "/assets/image-geane-3-Mp1s67wU.png",
+      "exists": true
+    },
+    {
+      "file": "dist/index.html",
+      "url": "/brand/cnpq-white.png",
+      "exists": true
+    },
+    {
+      "file": "dist/politica-de-privacidade/index.html",
+      "url": "/fonts/instrument-serif-regular.woff2",
+      "exists": true
+    },
+    {
+      "file": "dist/politica-de-privacidade/index.html",
+      "url": "/fonts/instrument-serif-italic.woff2",
+      "exists": true
+    },
+    {
+      "file": "dist/politica-de-privacidade/index.html",
+      "url": "/assets/index-DihJjoFv.js",
+      "exists": true
+    },
+    {
+      "file": "dist/politica-de-privacidade/index.html",
+      "url": "/assets/index-BANSPZHe.css",
+      "exists": true
+    },
+    {
+      "file": "dist/politica-de-privacidade/index.html",
+      "url": "/brand/whatsapp-white.svg",
+      "exists": true
+    },
+    {
+      "file": "dist/politica-de-privacidade/index.html",
+      "url": "/brand/cnpq-white.png",
+      "exists": true
+    }
+  ],
+  "routes": [
+    {
+      "file": "dist/index.html",
+      "h1": 1,
+      "oldImagePaths": false
+    },
+    {
+      "file": "dist/politica-de-privacidade/index.html",
+      "h1": 1,
+      "oldImagePaths": false
+    }
+  ],
+  "axe": [
+    {
+      "width": 390,
+      "route": "/",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast",
+        "frame-tested"
+      ]
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".care-step.care-step-reached:nth-child(4) > .care-step-copy > .care-number"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.33 (foreground color: #afa5c5, background color: #ffffff, font size: 48.0pt (64px), font weight: normal). Expected contrast ratio of 3:1"
+            },
+            {
+              "target": [
+                ".care-step.care-step-reached:nth-child(4) > .care-step-copy > h3"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.33 (foreground color: #afa5c5, background color: #ffffff, font size: 24.8pt (33px), font weight: normal). Expected contrast ratio of 3:1"
+            },
+            {
+              "target": [
+                ".care-step.care-step-reached:nth-child(4) > .care-step-copy > p"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.21 (foreground color: #aeaeae, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".care-step.care-step-reached:nth-child(5) > .care-step-copy > .care-number"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.33 (foreground color: #afa5c5, background color: #ffffff, font size: 48.0pt (64px), font weight: normal). Expected contrast ratio of 3:1"
+            },
+            {
+              "target": [
+                ".care-step.care-step-reached:nth-child(5) > .care-step-copy > p"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.21 (foreground color: #aeaeae, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast",
+        "frame-tested"
+      ]
+    },
+    {
+      "route": "/politica-de-privacidade",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    }
+  ],
+  "console": [],
+  "navigation": {
+    "backForwardTitle": "Política de Privacidade de Geane Crozeta",
+    "unknownDev": {
+      "title": "Geane Crozeta Psicóloga",
+      "homeShown": true
+    }
+  }
+}

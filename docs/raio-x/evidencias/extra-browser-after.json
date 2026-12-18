@@ -1,0 +1,1586 @@
+{
+  "checkedAt": "2026-12-15T12:37:30.542Z",
+  "baseUrl": "http://127.0.0.1:5180/",
+  "results": [
+    {
+      "width": 320,
+      "browser": "159.0.4402.55",
+      "testMethod": "Microsoft Edge real headless; tamanho raiz CSS de 16px para 32px em contexto de QA, sem editar aplicacao; nao equivale a zoom do navegador",
+      "normal": {
+        "rootFontSize": "16px",
+        "viewport": 320,
+        "scrollWidth": 320,
+        "horizontalOverflow": false,
+        "radioGridOverflow": [],
+        "targets": {
+          "header .brand": [
+            {
+              "tag": "A",
+              "text": "Geane Crozeta",
+              "width": 114.953125,
+              "height": 29.6875,
+              "meets44": false
+            }
+          ],
+          ".desktop-nav > a": [],
+          ".location-details a": [
+            {
+              "tag": "A",
+              "text": "+55 48 99615-4359",
+              "width": 151.5625,
+              "height": 44,
+              "meets44": true
+            }
+          ],
+          ".professional-footer-contact a": [
+            {
+              "tag": "A",
+              "text": "+55 48 99615-4359",
+              "width": 151.5625,
+              "height": 44,
+              "meets44": true
+            },
+            {
+              "tag": "A",
+              "text": "Rua José Manoel de Oliveira, s/n – Chácara Jardim Secreto, Bairro Sumaré, Lauro Müller – S",
+              "width": 284,
+              "height": 116,
+              "meets44": true
+            }
+          ],
+          ".contact-choice": [
+            {
+              "tag": "LABEL",
+              "text": "Nunca fiz psicoterapia.",
+              "width": 242,
+              "height": 56,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Já fiz psicoterapia anteriormente.",
+              "width": 242,
+              "height": 74.78125,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Atualmente faço psicoterapia.",
+              "width": 242,
+              "height": 74.78125,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Prefiro conversar sobre isso depois.",
+              "width": 242,
+              "height": 74.78125,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Atendimento online.",
+              "width": 242,
+              "height": 56,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Atendimento presencial.",
+              "width": 242,
+              "height": 56,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Tenho disponibilidade para ambos.",
+              "width": 242,
+              "height": 74.78125,
+              "meets44": true
+            }
+          ],
+          ".contact-choice input": [
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            }
+          ],
+          ".contact-consent > label": [
+            {
+              "tag": "LABEL",
+              "text": "Autorizo, de forma específica, o tratamento das informações que escolhi fornecer, inclusiv",
+              "width": 242,
+              "height": 204.375,
+              "meets44": true
+            }
+          ],
+          ".contact-consent input": [
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 18,
+              "height": 18,
+              "meets44": false
+            }
+          ]
+        },
+        "overflows": [
+          {
+            "tag": "svg",
+            "className": "wave-art wave-art-contact final-ct-art",
+            "left": 144.9741973876953,
+            "right": 735.0258331298828,
+            "width": 590.0516357421875
+          },
+          {
+            "tag": "path",
+            "className": "art-float-slow",
+            "left": 182.92051696777344,
+            "right": 755.6116180419922,
+            "width": 572.6911010742188
+          },
+          {
+            "tag": "path",
+            "className": "",
+            "left": 201.03024291992188,
+            "right": 782.6934509277344,
+            "width": 581.6632080078125
+          },
+          {
+            "tag": "path",
+            "className": "",
+            "left": 223.09237670898438,
+            "right": 804.7555847167969,
+            "width": 581.6632080078125
+          },
+          {
+            "tag": "path",
+            "className": "",
+            "left": 245.15452575683594,
+            "right": 826.8177947998047,
+            "width": 581.6632690429688
+          },
+          {
+            "tag": "INPUT",
+            "className": "",
+            "left": 219.03125,
+            "right": 396.03125,
+            "width": 177
+          }
+        ]
+      },
+      "enlarged": {
+        "rootFontSize": "32px",
+        "viewport": 320,
+        "scrollWidth": 320,
+        "horizontalOverflow": false,
+        "radioGridOverflow": [],
+        "targets": {
+          "header .brand": [
+            {
+              "tag": "A",
+              "text": "Geane Crozeta",
+              "width": 114.953125,
+              "height": 29.6875,
+              "meets44": false
+            }
+          ],
+          ".desktop-nav > a": [],
+          ".location-details a": [
+            {
+              "tag": "A",
+              "text": "+55 48 99615-4359",
+              "width": 184,
+              "height": 168,
+              "meets44": true
+            }
+          ],
+          ".professional-footer-contact a": [
+            {
+              "tag": "A",
+              "text": "+55 48 99615-4359",
+              "width": 248,
+              "height": 120,
+              "meets44": true
+            },
+            {
+              "tag": "A",
+              "text": "Rua José Manoel de Oliveira, s/n – Chácara Jardim Secreto, Bairro Sumaré, Lauro Müller – S",
+              "width": 248,
+              "height": 456,
+              "meets44": true
+            }
+          ],
+          ".contact-choice": [
+            {
+              "tag": "LABEL",
+              "text": "Nunca fiz psicoterapia.",
+              "width": 166,
+              "height": 371.578125,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Já fiz psicoterapia anteriormente.",
+              "width": 166,
+              "height": 550.765625,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Atualmente faço psicoterapia.",
+              "width": 166,
+              "height": 505.96875,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Prefiro conversar sobre isso depois.",
+              "width": 166,
+              "height": 595.5625,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Atendimento online.",
+              "width": 166,
+              "height": 326.78125,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Atendimento presencial.",
+              "width": 166,
+              "height": 416.375,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Tenho disponibilidade para ambos.",
+              "width": 166,
+              "height": 595.5625,
+              "meets44": true
+            }
+          ],
+          ".contact-choice input": [
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            }
+          ],
+          ".contact-consent > label": [
+            {
+              "tag": "LABEL",
+              "text": "Autorizo, de forma específica, o tratamento das informações que escolhi fornecer, inclusiv",
+              "width": 166,
+              "height": 1226.34375,
+              "meets44": true
+            }
+          ],
+          ".contact-consent input": [
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 36,
+              "height": 36,
+              "meets44": false
+            }
+          ]
+        },
+        "overflows": [
+          {
+            "tag": "svg",
+            "className": "wave-art wave-art-contact final-ct-art",
+            "left": 151.3668975830078,
+            "right": 728.6331329345703,
+            "width": 577.2662353515625
+          },
+          {
+            "tag": "path",
+            "className": "art-float-slow",
+            "left": 191.65745544433594,
+            "right": 747.9330291748047,
+            "width": 556.2755737304688
+          },
+          {
+            "tag": "path",
+            "className": "",
+            "left": 209.8050537109375,
+            "right": 774.2725830078125,
+            "width": 564.467529296875
+          },
+          {
+            "tag": "path",
+            "className": "",
+            "left": 231.8641815185547,
+            "right": 796.3317108154297,
+            "width": 564.467529296875
+          },
+          {
+            "tag": "path",
+            "className": "",
+            "left": 253.92332458496094,
+            "right": 818.3908538818359,
+            "width": 564.467529296875
+          },
+          {
+            "tag": "LABEL",
+            "className": "",
+            "left": 77,
+            "right": 437.046875,
+            "width": 360.046875
+          },
+          {
+            "tag": "INPUT",
+            "className": "",
+            "left": 437.046875,
+            "right": 614.046875,
+            "width": 177
+          },
+          {
+            "tag": "DIV",
+            "className": "",
+            "left": 143,
+            "right": 333.515625,
+            "width": 190.515625
+          },
+          {
+            "tag": "P",
+            "className": "",
+            "left": 143,
+            "right": 333.515625,
+            "width": 190.515625
+          },
+          {
+            "tag": "A",
+            "className": "",
+            "left": 143,
+            "right": 333.515625,
+            "width": 190.515625
+          },
+          {
+            "tag": "svg",
+            "className": "lucide lucide-arrow-up-right",
+            "left": 320.515625,
+            "right": 333.515625,
+            "width": 13
+          },
+          {
+            "tag": "path",
+            "className": "",
+            "left": 324.3072814941406,
+            "right": 329.7239685058594,
+            "width": 5.41668701171875
+          },
+          {
+            "tag": "path",
+            "className": "",
+            "left": 324.3072814941406,
+            "right": 329.7239685058594,
+            "width": 5.41668701171875
+          }
+        ]
+      },
+      "radioLabelActivatesInput": true,
+      "consentLabelActivatesInput": true,
+      "screenshots": [
+        "artifacts/raio-x/font200-after-320-hero.png",
+        "artifacts/raio-x/font200-after-320-form.png",
+        "artifacts/raio-x/font200-after-320-footer.png"
+      ]
+    },
+    {
+      "width": 390,
+      "browser": "159.0.4402.55",
+      "testMethod": "Microsoft Edge real headless; tamanho raiz CSS de 16px para 32px em contexto de QA, sem editar aplicacao; nao equivale a zoom do navegador",
+      "normal": {
+        "rootFontSize": "16px",
+        "viewport": 390,
+        "scrollWidth": 390,
+        "horizontalOverflow": false,
+        "radioGridOverflow": [],
+        "targets": {
+          "header .brand": [
+            {
+              "tag": "A",
+              "text": "Geane Crozeta",
+              "width": 119.546875,
+              "height": 30.875,
+              "meets44": false
+            }
+          ],
+          ".desktop-nav > a": [],
+          ".location-details a": [
+            {
+              "tag": "A",
+              "text": "+55 48 99615-4359",
+              "width": 151.5625,
+              "height": 44,
+              "meets44": true
+            }
+          ],
+          ".professional-footer-contact a": [
+            {
+              "tag": "A",
+              "text": "+55 48 99615-4359",
+              "width": 151.5625,
+              "height": 44,
+              "meets44": true
+            },
+            {
+              "tag": "A",
+              "text": "Rua José Manoel de Oliveira, s/n – Chácara Jardim Secreto, Bairro Sumaré, Lauro Müller – S",
+              "width": 350,
+              "height": 88,
+              "meets44": true
+            }
+          ],
+          ".contact-choice": [
+            {
+              "tag": "LABEL",
+              "text": "Nunca fiz psicoterapia.",
+              "width": 308,
+              "height": 56,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Já fiz psicoterapia anteriormente.",
+              "width": 308,
+              "height": 56,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Atualmente faço psicoterapia.",
+              "width": 308,
+              "height": 56,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Prefiro conversar sobre isso depois.",
+              "width": 308,
+              "height": 56,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Atendimento online.",
+              "width": 308,
+              "height": 56,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Atendimento presencial.",
+              "width": 308,
+              "height": 56,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Tenho disponibilidade para ambos.",
+              "width": 308,
+              "height": 56,
+              "meets44": true
+            }
+          ],
+          ".contact-choice input": [
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            }
+          ],
+          ".contact-consent > label": [
+            {
+              "tag": "LABEL",
+              "text": "Autorizo, de forma específica, o tratamento das informações que escolhi fornecer, inclusiv",
+              "width": 308,
+              "height": 156.28125,
+              "meets44": true
+            }
+          ],
+          ".contact-consent input": [
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 18,
+              "height": 18,
+              "meets44": false
+            }
+          ]
+        },
+        "overflows": [
+          {
+            "tag": "svg",
+            "className": "wave-art wave-art-contact final-ct-art",
+            "left": 214.9749755859375,
+            "right": 805.0250244140625,
+            "width": 590.050048828125
+          },
+          {
+            "tag": "path",
+            "className": "art-float-slow",
+            "left": 252.92176818847656,
+            "right": 825.6103668212891,
+            "width": 572.6885986328125
+          },
+          {
+            "tag": "path",
+            "className": "",
+            "left": 271.03131103515625,
+            "right": 852.6925048828125,
+            "width": 581.6611938476562
+          },
+          {
+            "tag": "path",
+            "className": "",
+            "left": 293.0934753417969,
+            "right": 874.7546081542969,
+            "width": 581.6611328125
+          },
+          {
+            "tag": "path",
+            "className": "",
+            "left": 315.1556091308594,
+            "right": 896.8167419433594,
+            "width": 581.6611328125
+          },
+          {
+            "tag": "INPUT",
+            "className": "",
+            "left": 221.03125,
+            "right": 398.03125,
+            "width": 177
+          }
+        ]
+      },
+      "enlarged": {
+        "rootFontSize": "32px",
+        "viewport": 390,
+        "scrollWidth": 390,
+        "horizontalOverflow": false,
+        "radioGridOverflow": [],
+        "targets": {
+          "header .brand": [
+            {
+              "tag": "A",
+              "text": "Geane Crozeta",
+              "width": 119.546875,
+              "height": 30.875,
+              "meets44": false
+            }
+          ],
+          ".desktop-nav > a": [],
+          ".location-details a": [
+            {
+              "tag": "A",
+              "text": "+55 48 99615-4359",
+              "width": 246,
+              "height": 112,
+              "meets44": true
+            }
+          ],
+          ".professional-footer-contact a": [
+            {
+              "tag": "A",
+              "text": "+55 48 99615-4359",
+              "width": 303.125,
+              "height": 88,
+              "meets44": true
+            },
+            {
+              "tag": "A",
+              "text": "Rua José Manoel de Oliveira, s/n – Chácara Jardim Secreto, Bairro Sumaré, Lauro Müller – S",
+              "width": 310,
+              "height": 400,
+              "meets44": true
+            }
+          ],
+          ".contact-choice": [
+            {
+              "tag": "LABEL",
+              "text": "Nunca fiz psicoterapia.",
+              "width": 228,
+              "height": 237.1875,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Já fiz psicoterapia anteriormente.",
+              "width": 228,
+              "height": 281.984375,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Atualmente faço psicoterapia.",
+              "width": 228,
+              "height": 237.1875,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Prefiro conversar sobre isso depois.",
+              "width": 228,
+              "height": 281.984375,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Atendimento online.",
+              "width": 228,
+              "height": 192.390625,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Atendimento presencial.",
+              "width": 228,
+              "height": 237.1875,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Tenho disponibilidade para ambos.",
+              "width": 228,
+              "height": 281.984375,
+              "meets44": true
+            }
+          ],
+          ".contact-choice input": [
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            }
+          ],
+          ".contact-consent > label": [
+            {
+              "tag": "LABEL",
+              "text": "Autorizo, de forma específica, o tratamento das informações que escolhi fornecer, inclusiv",
+              "width": 228,
+              "height": 1130.15625,
+              "meets44": true
+            }
+          ],
+          ".contact-consent input": [
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 36,
+              "height": 36,
+              "meets44": false
+            }
+          ]
+        },
+        "overflows": [
+          {
+            "tag": "svg",
+            "className": "wave-art wave-art-contact final-ct-art",
+            "left": 221.05288696289062,
+            "right": 798.9471740722656,
+            "width": 577.894287109375
+          },
+          {
+            "tag": "path",
+            "className": "art-float-slow",
+            "left": 261.2799072265625,
+            "right": 818.2330322265625,
+            "width": 556.953125
+          },
+          {
+            "tag": "path",
+            "className": "",
+            "left": 279.3779296875,
+            "right": 844.6851806640625,
+            "width": 565.3072509765625
+          },
+          {
+            "tag": "path",
+            "className": "",
+            "left": 301.4377136230469,
+            "right": 866.7449645996094,
+            "width": 565.3072509765625
+          },
+          {
+            "tag": "path",
+            "className": "",
+            "left": 323.4975280761719,
+            "right": 888.8047790527344,
+            "width": 565.3072509765625
+          },
+          {
+            "tag": "LABEL",
+            "className": "",
+            "left": 81,
+            "right": 441.046875,
+            "width": 360.046875
+          },
+          {
+            "tag": "INPUT",
+            "className": "",
+            "left": 441.046875,
+            "right": 618.046875,
+            "width": 177
+          }
+        ]
+      },
+      "radioLabelActivatesInput": true,
+      "consentLabelActivatesInput": true,
+      "screenshots": [
+        "artifacts/raio-x/font200-after-390-hero.png",
+        "artifacts/raio-x/font200-after-390-form.png",
+        "artifacts/raio-x/font200-after-390-footer.png"
+      ]
+    },
+    {
+      "width": 1440,
+      "browser": "159.0.4402.55",
+      "testMethod": "Microsoft Edge real headless; tamanho raiz CSS de 16px para 32px em contexto de QA, sem editar aplicacao; nao equivale a zoom do navegador",
+      "normal": {
+        "rootFontSize": "16px",
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "horizontalOverflow": false,
+        "radioGridOverflow": [],
+        "targets": {
+          "header .brand": [
+            {
+              "tag": "A",
+              "text": "Geane Crozeta",
+              "width": 144.75,
+              "height": 37.390625,
+              "meets44": false
+            }
+          ],
+          ".desktop-nav > a": [
+            {
+              "tag": "A",
+              "text": "Início",
+              "width": 54.703125,
+              "height": 42,
+              "meets44": false
+            },
+            {
+              "tag": "A",
+              "text": "Sobre",
+              "width": 58.359375,
+              "height": 42,
+              "meets44": false
+            },
+            {
+              "tag": "A",
+              "text": "Atendimento",
+              "width": 99.78125,
+              "height": 42,
+              "meets44": false
+            },
+            {
+              "tag": "A",
+              "text": "Entre em contato",
+              "width": 163.078125,
+              "height": 45,
+              "meets44": true
+            }
+          ],
+          ".location-details a": [
+            {
+              "tag": "A",
+              "text": "+55 48 99615-4359",
+              "width": 142.09375,
+              "height": 32,
+              "meets44": false
+            }
+          ],
+          ".professional-footer-contact a": [
+            {
+              "tag": "A",
+              "text": "+55 48 99615-4359",
+              "width": 132.625,
+              "height": 32,
+              "meets44": false
+            },
+            {
+              "tag": "A",
+              "text": "Rua José Manoel de Oliveira, s/n – Chácara Jardim Secreto, Bairro Sumaré, Lauro Müller – S",
+              "width": 505.34375,
+              "height": 53,
+              "meets44": true
+            }
+          ],
+          ".contact-choice": [
+            {
+              "tag": "LABEL",
+              "text": "Nunca fiz psicoterapia.",
+              "width": 439,
+              "height": 52,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Já fiz psicoterapia anteriormente.",
+              "width": 439,
+              "height": 52,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Atualmente faço psicoterapia.",
+              "width": 439,
+              "height": 52,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Prefiro conversar sobre isso depois.",
+              "width": 439,
+              "height": 52,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Atendimento online.",
+              "width": 439,
+              "height": 52,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Atendimento presencial.",
+              "width": 439,
+              "height": 52,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Tenho disponibilidade para ambos.",
+              "width": 439,
+              "height": 52,
+              "meets44": true
+            }
+          ],
+          ".contact-choice input": [
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            }
+          ],
+          ".contact-consent > label": [
+            {
+              "tag": "LABEL",
+              "text": "Autorizo, de forma específica, o tratamento das informações que escolhi fornecer, inclusiv",
+              "width": 910,
+              "height": 84.140625,
+              "meets44": true
+            }
+          ],
+          ".contact-consent input": [
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 18,
+              "height": 18,
+              "meets44": false
+            }
+          ]
+        },
+        "overflows": [
+          {
+            "tag": "OL",
+            "className": "care-flow",
+            "left": 80,
+            "right": 2160,
+            "width": 2080
+          },
+          {
+            "tag": "LI",
+            "className": "care-step",
+            "left": 1148,
+            "right": 1448,
+            "width": 300
+          },
+          {
+            "tag": "DIV",
+            "className": "care-step-copy",
+            "left": 1162,
+            "right": 1450,
+            "width": 288
+          },
+          {
+            "tag": "SPAN",
+            "className": "care-number",
+            "left": 1162,
+            "right": 1450,
+            "width": 288
+          },
+          {
+            "tag": "H3",
+            "className": "",
+            "left": 1162,
+            "right": 1450,
+            "width": 288
+          },
+          {
+            "tag": "P",
+            "className": "",
+            "left": 1162,
+            "right": 1450,
+            "width": 288
+          },
+          {
+            "tag": "LI",
+            "className": "care-step",
+            "left": 1504,
+            "right": 1804,
+            "width": 300
+          },
+          {
+            "tag": "SPAN",
+            "className": "care-marker",
+            "left": 1504,
+            "right": 1519,
+            "width": 15
+          },
+          {
+            "tag": "DIV",
+            "className": "care-step-copy",
+            "left": 1518,
+            "right": 1806,
+            "width": 288
+          },
+          {
+            "tag": "SPAN",
+            "className": "care-number",
+            "left": 1518,
+            "right": 1806,
+            "width": 288
+          },
+          {
+            "tag": "H3",
+            "className": "",
+            "left": 1518,
+            "right": 1806,
+            "width": 288
+          },
+          {
+            "tag": "P",
+            "className": "",
+            "left": 1518,
+            "right": 1806,
+            "width": 288
+          },
+          {
+            "tag": "LI",
+            "className": "care-step",
+            "left": 1860,
+            "right": 2160,
+            "width": 300
+          },
+          {
+            "tag": "SPAN",
+            "className": "care-marker",
+            "left": 1860,
+            "right": 1875,
+            "width": 15
+          },
+          {
+            "tag": "DIV",
+            "className": "care-step-copy",
+            "left": 1874,
+            "right": 2162,
+            "width": 288
+          },
+          {
+            "tag": "SPAN",
+            "className": "care-number",
+            "left": 1874,
+            "right": 2162,
+            "width": 288
+          },
+          {
+            "tag": "H3",
+            "className": "",
+            "left": 1874,
+            "right": 2162,
+            "width": 288
+          },
+          {
+            "tag": "P",
+            "className": "",
+            "left": 1874,
+            "right": 2162,
+            "width": 288
+          },
+          {
+            "tag": "svg",
+            "className": "wave-art wave-art-contact final-ct-art",
+            "left": 825.1630249023438,
+            "right": 1674.8369140625,
+            "width": 849.6738891601562
+          },
+          {
+            "tag": "path",
+            "className": "art-float-slow",
+            "left": 879.805908203125,
+            "right": 1704.4803466796875,
+            "width": 824.6744384765625
+          }
+        ]
+      },
+      "enlarged": {
+        "rootFontSize": "32px",
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "horizontalOverflow": false,
+        "radioGridOverflow": [],
+        "targets": {
+          "header .brand": [
+            {
+              "tag": "A",
+              "text": "Geane Crozeta",
+              "width": 144.75,
+              "height": 37.390625,
+              "meets44": false
+            }
+          ],
+          ".desktop-nav > a": [
+            {
+              "tag": "A",
+              "text": "Início",
+              "width": 54.703125,
+              "height": 42,
+              "meets44": false
+            },
+            {
+              "tag": "A",
+              "text": "Sobre",
+              "width": 58.359375,
+              "height": 42,
+              "meets44": false
+            },
+            {
+              "tag": "A",
+              "text": "Atendimento",
+              "width": 99.78125,
+              "height": 42,
+              "meets44": false
+            },
+            {
+              "tag": "A",
+              "text": "Entre em contato",
+              "width": 163.078125,
+              "height": 45,
+              "meets44": true
+            }
+          ],
+          ".location-details a": [
+            {
+              "tag": "A",
+              "text": "+55 48 99615-4359",
+              "width": 284.1875,
+              "height": 64,
+              "meets44": true
+            }
+          ],
+          ".professional-footer-contact a": [
+            {
+              "tag": "A",
+              "text": "+55 48 99615-4359",
+              "width": 265.234375,
+              "height": 64,
+              "meets44": true
+            },
+            {
+              "tag": "A",
+              "text": "Rua José Manoel de Oliveira, s/n – Chácara Jardim Secreto, Bairro Sumaré, Lauro Müller – S",
+              "width": 522.015625,
+              "height": 204,
+              "meets44": true
+            }
+          ],
+          ".contact-choice": [
+            {
+              "tag": "LABEL",
+              "text": "Nunca fiz psicoterapia.",
+              "width": 581.390625,
+              "height": 104,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Já fiz psicoterapia anteriormente.",
+              "width": 581.390625,
+              "height": 104,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Atualmente faço psicoterapia.",
+              "width": 581.390625,
+              "height": 104,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Prefiro conversar sobre isso depois.",
+              "width": 581.390625,
+              "height": 139.59375,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Atendimento online.",
+              "width": 581.40625,
+              "height": 104,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Atendimento presencial.",
+              "width": 581.40625,
+              "height": 104,
+              "meets44": true
+            },
+            {
+              "tag": "LABEL",
+              "text": "Tenho disponibilidade para ambos.",
+              "width": 581.40625,
+              "height": 104,
+              "meets44": true
+            }
+          ],
+          ".contact-choice input": [
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            },
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 1,
+              "height": 1,
+              "meets44": false
+            }
+          ],
+          ".contact-consent > label": [
+            {
+              "tag": "LABEL",
+              "text": "Autorizo, de forma específica, o tratamento das informações que escolhi fornecer, inclusiv",
+              "width": 1202.796875,
+              "height": 168.28125,
+              "meets44": true
+            }
+          ],
+          ".contact-consent input": [
+            {
+              "tag": "INPUT",
+              "text": "",
+              "width": 36,
+              "height": 36,
+              "meets44": false
+            }
+          ]
+        },
+        "overflows": [
+          {
+            "tag": "OL",
+            "className": "care-flow",
+            "left": 60.015625,
+            "right": 2140.015625,
+            "width": 2080
+          },
+          {
+            "tag": "LI",
+            "className": "care-step",
+            "left": 1484.015625,
+            "right": 1784.015625,
+            "width": 300
+          },
+          {
+            "tag": "SPAN",
+            "className": "care-marker",
+            "left": 1484.015625,
+            "right": 1499.015625,
+            "width": 15
+          },
+          {
+            "tag": "DIV",
+            "className": "care-step-copy",
+            "left": 1496.79248046875,
+            "right": 1784.79248046875,
+            "width": 288
+          },
+          {
+            "tag": "SPAN",
+            "className": "care-number",
+            "left": 1496.79248046875,
+            "right": 1784.79248046875,
+            "width": 288
+          },
+          {
+            "tag": "H3",
+            "className": "",
+            "left": 1496.79248046875,
+            "right": 1784.79248046875,
+            "width": 288
+          },
+          {
+            "tag": "P",
+            "className": "",
+            "left": 1496.79248046875,
+            "right": 1784.79248046875,
+            "width": 288
+          },
+          {
+            "tag": "LI",
+            "className": "care-step",
+            "left": 1840.015625,
+            "right": 2140.015625,
+            "width": 300
+          },
+          {
+            "tag": "SPAN",
+            "className": "care-marker",
+            "left": 1839.9923095703125,
+            "right": 1855.0389404296875,
+            "width": 15.046630859375
+          },
+          {
+            "tag": "DIV",
+            "className": "care-step-copy",
+            "left": 1852.79248046875,
+            "right": 2140.79248046875,
+            "width": 288
+          },
+          {
+            "tag": "SPAN",
+            "className": "care-number",
+            "left": 1852.79248046875,
+            "right": 2140.79248046875,
+            "width": 288
+          },
+          {
+            "tag": "H3",
+            "className": "",
+            "left": 1852.79248046875,
+            "right": 2140.79248046875,
+            "width": 288
+          },
+          {
+            "tag": "P",
+            "className": "",
+            "left": 1852.79248046875,
+            "right": 2140.79248046875,
+            "width": 288
+          },
+          {
+            "tag": "svg",
+            "className": "wave-art wave-art-contact final-ct-art",
+            "left": 834.3049926757812,
+            "right": 1665.6949462890625,
+            "width": 831.3899536132812
+          },
+          {
+            "tag": "path",
+            "className": "art-float-slow",
+            "left": 892.31103515625,
+            "right": 1693.4833984375,
+            "width": 801.17236328125
+          },
+          {
+            "tag": "path",
+            "className": "",
+            "left": 918.4331665039062,
+            "right": 1731.435791015625,
+            "width": 813.0026245117188
+          },
+          {
+            "tag": "path",
+            "className": "",
+            "left": 950.1984252929688,
+            "right": 1763.2010498046875,
+            "width": 813.0026245117188
+          },
+          {
+            "tag": "path",
+            "className": "",
+            "left": 981.9637451171875,
+            "right": 1794.96630859375,
+            "width": 813.0025634765625
+          }
+        ]
+      },
+      "radioLabelActivatesInput": true,
+      "consentLabelActivatesInput": true,
+      "screenshots": [
+        "artifacts/raio-x/font200-after-1440-hero.png",
+        "artifacts/raio-x/font200-after-1440-form.png",
+        "artifacts/raio-x/font200-after-1440-footer.png"
+      ]
+    }
+  ]
+}

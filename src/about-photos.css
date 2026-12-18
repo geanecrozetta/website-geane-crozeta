@@ -1,0 +1,76 @@
+/* The supplied PNGs already contain the two angles from the approved Figma.
+   Preserve their alpha and native framing; never apply a second rotation. */
+.profile-grid { align-items: center; }
+.opening-narrative .profile-visual.about-photo-collage {
+  position: relative;
+  width: 100%;
+  max-width: 42rem;
+  min-width: 0;
+  aspect-ratio: 728 / 776;
+  justify-self: center;
+  align-self: center;
+  isolation: isolate;
+}
+.about-photo-collage .about-photo {
+  position: absolute;
+  margin: 0;
+  min-width: 0;
+  line-height: 0;
+}
+.about-photo picture,
+.about-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+}
+.about-photo img { object-fit: cover; }
+.about-photo-graduation { left: 9.5%; top: 2.7%; width: 43.4%; z-index: 0; }
+.about-photo-graduation img { object-position: 50% 20%; border-radius: 2px; }
+.about-photo-portrait { left: 34.2%; top: 13.2%; width: 65.1%; z-index: 1; }
+.about-photo-portrait img { object-position: 50% 35%; }
+.about-photo-seated { left: .7%; top: 29.8%; width: 63.5%; z-index: 2; }
+.about-photo-seated img { object-position: 50% 28%; }
+
+/* Fade wrappers move vertically while the supplied photographic angles stay fixed. */
+.opening-narrative .about-photo-collage .about-photo.reveal-ready {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity .8s var(--ease), transform .8s var(--ease);
+  transition-delay: var(--delay, 0ms);
+}
+.opening-narrative .about-photo-collage .about-photo.reveal-ready.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (min-width: 761px) and (max-width: 960px) {
+  .opening-narrative .profile-visual.about-photo-collage { max-width: 36rem; }
+}
+
+/* A separate reading composition on phones: two earlier portraits above a
+   generous featured photograph. Natural image ratios keep every face visible. */
+@media (max-width: 760px), (max-width: 960px) and (max-height: 500px) and (pointer: coarse) {
+  .opening-narrative .profile-visual.about-photo-collage {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: clamp(.75rem, 3vw, 1.25rem);
+    width: 100%;
+    max-width: 32rem;
+    aspect-ratio: auto;
+    padding: 0;
+  }
+  .about-photo-collage .about-photo { position: relative; inset: auto; width: 100%; }
+  .about-photo-collage .about-photo-graduation { width: 88%; justify-self: end; }
+  .about-photo-collage .about-photo-portrait { width: 112%; justify-self: end; }
+  .about-photo-collage .about-photo-seated { grid-column: 1 / -1; width: 92%; justify-self: center; margin-top: -.375rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .opening-narrative .about-photo-collage .about-photo.reveal-ready {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

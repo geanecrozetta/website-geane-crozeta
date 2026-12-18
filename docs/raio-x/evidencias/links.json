@@ -1,0 +1,354 @@
+{
+  "checkedAt": "2026-12-15T12:29:36.819Z",
+  "scope": "Somente GET publico, sem autenticar e sem enviar mensagens ou formularios. Status HTTP nao confirma titularidade nem exatidao de dados profissionais.",
+  "external": [
+    {
+      "name": "whatsapp",
+      "method": "GET",
+      "url": "https://wa.me/5548996154359?text=Ol%C3%A1%2C%20Geane!%20Conheci%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20atendimentos.",
+      "status": 200,
+      "finalUrl": "https://api.whatsapp.com/send/?phone=5548996154359&text=Ol%C3%A1%2C+Geane%21+Conheci+seu+site+e+gostaria+de+saber+mais+sobre+os+atendimentos.&type=phone_number&app_absent=0",
+      "seconds": 1.218,
+      "title": "Share on WhatsApp",
+      "barriers": [],
+      "error": null,
+      "bodyBytes": 216866,
+      "ownershipVerified": false,
+      "bodyFile": "artifacts/raio-x/link-whatsapp.html",
+      "antiBotCodeMentioned": true,
+      "review": "Pagina publica respondeu com titulo identificavel. Referencias a protecao anti-bot em scripts, se presentes, nao provam bloqueio do acesso."
+    },
+    {
+      "name": "appointment",
+      "method": "GET",
+      "url": "https://wa.me/5548996154359?text=Ol%C3%A1%2C%20Geane!%20Conheci%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20agendamento%20de%20uma%20consulta.",
+      "status": 200,
+      "finalUrl": "https://api.whatsapp.com/send/?phone=5548996154359&text=Ol%C3%A1%2C+Geane%21+Conheci+seu+site+e+gostaria+de+saber+mais+sobre+o+agendamento+de+uma+consulta.&type=phone_number&app_absent=0",
+      "seconds": 0.939,
+      "title": "Share on WhatsApp",
+      "barriers": [],
+      "error": null,
+      "bodyBytes": 217813,
+      "ownershipVerified": false,
+      "bodyFile": "artifacts/raio-x/link-appointment.html",
+      "antiBotCodeMentioned": true,
+      "review": "Pagina publica respondeu com titulo identificavel. Referencias a protecao anti-bot em scripts, se presentes, nao provam bloqueio do acesso."
+    },
+    {
+      "name": "privacy",
+      "method": "GET",
+      "url": "https://wa.me/5548996154359?text=Ol%C3%A1%2C%20Geane!%20Gostaria%20de%20fazer%20uma%20solicita%C3%A7%C3%A3o%20relacionada%20%C3%A0%20privacidade%20e%20aos%20meus%20dados%20pessoais.",
+      "status": 200,
+      "finalUrl": "https://api.whatsapp.com/send/?phone=5548996154359&text=Ol%C3%A1%2C+Geane%21+Gostaria+de+fazer+uma+solicita%C3%A7%C3%A3o+relacionada+%C3%A0+privacidade+e+aos+meus+dados+pessoais.&type=phone_number&app_absent=0",
+      "seconds": 1.091,
+      "title": "Share on WhatsApp",
+      "barriers": [],
+      "error": null,
+      "bodyBytes": 219324,
+      "ownershipVerified": false,
+      "bodyFile": "artifacts/raio-x/link-privacy.html",
+      "antiBotCodeMentioned": true,
+      "review": "Pagina publica respondeu com titulo identificavel. Referencias a protecao anti-bot em scripts, se presentes, nao provam bloqueio do acesso."
+    },
+    {
+      "name": "instagram",
+      "method": "GET",
+      "url": "https://www.instagram.com/psigeanecrozeta/",
+      "status": 200,
+      "finalUrl": "https://www.instagram.com/psigeanecrozeta/",
+      "seconds": 1.99,
+      "title": "Geane Crozeta - CRP 06/52713 (&#064;psigeanecrozeta) • Instagram photos and videos",
+      "barriers": [],
+      "error": null,
+      "bodyBytes": 732974,
+      "ownershipVerified": false,
+      "bodyFile": "artifacts/raio-x/link-instagram.html",
+      "antiBotCodeMentioned": true,
+      "review": "Pagina publica respondeu com titulo identificavel. Referencias a protecao anti-bot em scripts, se presentes, nao provam bloqueio do acesso."
+    },
+    {
+      "name": "linkedin",
+      "method": "GET",
+      "url": "https://www.linkedin.com/in/geane-crozeta-5aa383456/",
+      "status": 999,
+      "finalUrl": "https://www.linkedin.com/in/geane-crozeta-5aa383456/",
+      "seconds": 0.363,
+      "title": null,
+      "barriers": [
+        "Acesso restrito, bloqueado ou limitado nesta consulta"
+      ],
+      "error": null,
+      "bodyBytes": 1530,
+      "ownershipVerified": false,
+      "bodyFile": "artifacts/raio-x/link-linkedin.html"
+    },
+    {
+      "name": "doctoralia",
+      "method": "GET",
+      "url": "https://www.doctoralia.com.br/perfil/geane-aparecida-crozeta",
+      "status": null,
+      "finalUrl": "https://www.doctoralia.com.br/perfil/geane-aparecida-crozeta",
+      "seconds": 23.846,
+      "title": null,
+      "barriers": [],
+      "error": "curl: (28) Failed to connect to www.doctoralia.com.br:443 after 21709 ms: Could not connect to server\r\n",
+      "bodyBytes": 0,
+      "ownershipVerified": false,
+      "bodyFile": "artifacts/raio-x/link-doctoralia.html"
+    },
+    {
+      "name": "lattes",
+      "method": "GET",
+      "url": "https://busca-cv-lattes.cnpq.br/curriculo/3095188281214022",
+      "status": null,
+      "finalUrl": "https://busca-cv-lattes.cnpq.br/curriculo/3095188281214022",
+      "seconds": 21.163,
+      "title": null,
+      "barriers": [],
+      "error": "curl: (28) Failed to connect to busca-cv-lattes.cnpq.br:443 after 21083 ms: Could not connect to server\r\n",
+      "bodyBytes": 0,
+      "ownershipVerified": false,
+      "bodyFile": "artifacts/raio-x/link-lattes.html"
+    },
+    {
+      "name": "facebook",
+      "method": "GET",
+      "url": "https://www.facebook.com/1258377054184556",
+      "status": 200,
+      "finalUrl": "https://www.facebook.com/people/Psic%C3%B3loga-Geane-Crozeta-Terapia-Cognitiva-Comportamental/100065079600821/",
+      "seconds": 1.57,
+      "title": "Psicóloga Geane Crozeta - Terapia Cognitiva Comportamental | Florianópolis SC",
+      "barriers": [],
+      "error": null,
+      "bodyBytes": 529995,
+      "ownershipVerified": false,
+      "bodyFile": "artifacts/raio-x/link-facebook.html",
+      "antiBotCodeMentioned": true,
+      "review": "Pagina publica respondeu com titulo identificavel. Referencias a protecao anti-bot em scripts, se presentes, nao provam bloqueio do acesso.",
+      "contentNote": "Titulo recebido menciona Florianopolis SC, enquanto o endereco no site e Lauro Muller SC. Confirmar atualidade dos dados com a profissional; nao deduzir endereco pelo perfil externo."
+    },
+    {
+      "name": "googleMaps",
+      "method": "GET",
+      "url": "https://www.google.com/maps/search/?api=1&query=Rua%20Jos%C3%A9%20Manoel%20de%20Oliveira%2C%20s%2Fn%20%E2%80%93%20Ch%C3%A1cara%20Jardim%20Secreto%2C%20Bairro%20Sumar%C3%A9%2C%20Lauro%20M%C3%BCller%20%E2%80%93%20SC%2C%20CEP%2088880-000",
+      "status": 200,
+      "finalUrl": "https://www.google.com/maps/search/?api=1&query=Rua%20Jos%C3%A9%20Manoel%20de%20Oliveira%2C%20s%2Fn%20%E2%80%93%20Ch%C3%A1cara%20Jardim%20Secreto%2C%20Bairro%20Sumar%C3%A9%2C%20Lauro%20M%C3%BCller%20%E2%80%93%20SC%2C%20CEP%2088880-000",
+      "seconds": 0.872,
+      "title": "Google Maps",
+      "barriers": [],
+      "error": null,
+      "bodyBytes": 230843,
+      "ownershipVerified": false,
+      "bodyFile": "artifacts/raio-x/link-googleMaps.html",
+      "antiBotCodeMentioned": false,
+      "review": "Pagina publica respondeu com titulo identificavel. Referencias a protecao anti-bot em scripts, se presentes, nao provam bloqueio do acesso."
+    },
+    {
+      "name": "googleMapsEmbed",
+      "method": "GET",
+      "url": "https://maps.google.com/maps?q=Rua%20Jos%C3%A9%20Manoel%20de%20Oliveira%2C%20s%2Fn%20%E2%80%93%20Ch%C3%A1cara%20Jardim%20Secreto%2C%20Bairro%20Sumar%C3%A9%2C%20Lauro%20M%C3%BCller%20%E2%80%93%20SC%2C%20CEP%2088880-000&output=embed&hl=pt-BR",
+      "status": 200,
+      "finalUrl": "https://www.google.com/maps/embed?origin=mfe&pb=!1m2!2m1!1sRua+Jos%C3%A9+Manoel+de+Oliveira,+s/n+%E2%80%93+Ch%C3%A1cara+Jardim+Secreto,+Bairro+Sumar%C3%A9,+Lauro+M%C3%BCller+%E2%80%93+SC,+CEP+88880-000!3m1!1spt-BR!5m1!1spt-BR",
+      "seconds": 1.121,
+      "title": null,
+      "barriers": [],
+      "error": null,
+      "bodyBytes": 2702,
+      "ownershipVerified": false,
+      "bodyFile": "artifacts/raio-x/link-googleMapsEmbed.html"
+    }
+  ],
+  "email": {
+    "configured": false,
+    "renderedMailto": false,
+    "pendingDisplay": "contato@psigeanecrozeta"
+  },
+  "anchors": {
+    "basis": "IDs do codigo e hrefs do HTML pre-renderizado atual em dist; nao substitui teste visual de scroll",
+    "internalAnchors": [
+      {
+        "route": "/",
+        "href": "#conteudo",
+        "targetRoute": "/",
+        "targetId": "conteudo",
+        "exists": true
+      },
+      {
+        "route": "/",
+        "href": "#inicio",
+        "targetRoute": "/",
+        "targetId": "inicio",
+        "exists": true
+      },
+      {
+        "route": "/",
+        "href": "#sobre",
+        "targetRoute": "/",
+        "targetId": "sobre",
+        "exists": true
+      },
+      {
+        "route": "/",
+        "href": "#atendimentos",
+        "targetRoute": "/",
+        "targetId": "atendimentos",
+        "exists": true
+      },
+      {
+        "route": "/politica-de-privacidade",
+        "href": "#conteudo",
+        "targetRoute": "/politica-de-privacidade",
+        "targetId": "conteudo",
+        "exists": true
+      },
+      {
+        "route": "/politica-de-privacidade",
+        "href": "/#inicio",
+        "targetRoute": "/",
+        "targetId": "inicio",
+        "exists": true
+      },
+      {
+        "route": "/politica-de-privacidade",
+        "href": "/#sobre",
+        "targetRoute": "/",
+        "targetId": "sobre",
+        "exists": true
+      },
+      {
+        "route": "/politica-de-privacidade",
+        "href": "/#atendimentos",
+        "targetRoute": "/",
+        "targetId": "atendimentos",
+        "exists": true
+      },
+      {
+        "route": "/politica-de-privacidade",
+        "href": "#privacidade-apresentacao",
+        "targetRoute": "/politica-de-privacidade",
+        "targetId": "privacidade-apresentacao",
+        "exists": true
+      },
+      {
+        "route": "/politica-de-privacidade",
+        "href": "#privacidade-responsavel",
+        "targetRoute": "/politica-de-privacidade",
+        "targetId": "privacidade-responsavel",
+        "exists": true
+      },
+      {
+        "route": "/politica-de-privacidade",
+        "href": "#privacidade-dados",
+        "targetRoute": "/politica-de-privacidade",
+        "targetId": "privacidade-dados",
+        "exists": true
+      },
+      {
+        "route": "/politica-de-privacidade",
+        "href": "#privacidade-finalidades",
+        "targetRoute": "/politica-de-privacidade",
+        "targetId": "privacidade-finalidades",
+        "exists": true
+      },
+      {
+        "route": "/politica-de-privacidade",
+        "href": "#privacidade-whatsapp",
+        "targetRoute": "/politica-de-privacidade",
+        "targetId": "privacidade-whatsapp",
+        "exists": true
+      },
+      {
+        "route": "/politica-de-privacidade",
+        "href": "#privacidade-servicos-externos",
+        "targetRoute": "/politica-de-privacidade",
+        "targetId": "privacidade-servicos-externos",
+        "exists": true
+      },
+      {
+        "route": "/politica-de-privacidade",
+        "href": "#privacidade-google-maps",
+        "targetRoute": "/politica-de-privacidade",
+        "targetId": "privacidade-google-maps",
+        "exists": true
+      },
+      {
+        "route": "/politica-de-privacidade",
+        "href": "#privacidade-cookies",
+        "targetRoute": "/politica-de-privacidade",
+        "targetId": "privacidade-cookies",
+        "exists": true
+      },
+      {
+        "route": "/politica-de-privacidade",
+        "href": "#privacidade-compartilhamento",
+        "targetRoute": "/politica-de-privacidade",
+        "targetId": "privacidade-compartilhamento",
+        "exists": true
+      },
+      {
+        "route": "/politica-de-privacidade",
+        "href": "#privacidade-seguranca",
+        "targetRoute": "/politica-de-privacidade",
+        "targetId": "privacidade-seguranca",
+        "exists": true
+      },
+      {
+        "route": "/politica-de-privacidade",
+        "href": "#privacidade-conservacao",
+        "targetRoute": "/politica-de-privacidade",
+        "targetId": "privacidade-conservacao",
+        "exists": true
+      },
+      {
+        "route": "/politica-de-privacidade",
+        "href": "#privacidade-direitos",
+        "targetRoute": "/politica-de-privacidade",
+        "targetId": "privacidade-direitos",
+        "exists": true
+      },
+      {
+        "route": "/politica-de-privacidade",
+        "href": "#privacidade-menores",
+        "targetRoute": "/politica-de-privacidade",
+        "targetId": "privacidade-menores",
+        "exists": true
+      },
+      {
+        "route": "/politica-de-privacidade",
+        "href": "#privacidade-transferencias",
+        "targetRoute": "/politica-de-privacidade",
+        "targetId": "privacidade-transferencias",
+        "exists": true
+      },
+      {
+        "route": "/politica-de-privacidade",
+        "href": "#privacidade-atualizacoes",
+        "targetRoute": "/politica-de-privacidade",
+        "targetId": "privacidade-atualizacoes",
+        "exists": true
+      },
+      {
+        "route": "/politica-de-privacidade",
+        "href": "#privacidade-contato-privacidade",
+        "targetRoute": "/politica-de-privacidade",
+        "targetId": "privacidade-contato-privacidade",
+        "exists": true
+      }
+    ],
+    "sourceNavigation": [
+      {
+        "href": "#inicio",
+        "sourceIdExists": true
+      },
+      {
+        "href": "#sobre",
+        "sourceIdExists": true
+      },
+      {
+        "href": "#atendimentos",
+        "sourceIdExists": true
+      }
+    ],
+    "failures": []
+  }
+}
