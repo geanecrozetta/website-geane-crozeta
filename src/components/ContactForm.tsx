@@ -157,7 +157,8 @@ export function ContactForm({ endpoint = contactFormConfig.endpoint }: ContactFo
           paraQuem: values.recipient,
           modalidade: values.attendance,
           tratamento: values.treatment.map(item => item === 'Outro' ? `Outro: ${values.treatmentOther}` : item),
-          website: consent: values.consent, honeypot?.value ?? '',
+                    consent: values.consent,
+          website: honeypot?.value ?? '',
         }),
         credentials: 'omit', cache: 'no-store', referrerPolicy: 'no-referrer', redirect: 'follow', signal: controller.signal,
       });
