@@ -147,7 +147,7 @@ export function ContactForm({ endpoint = contactFormConfig.endpoint }: ContactFo
     const honeypot = formRef.current?.elements.namedItem('website') as HTMLInputElement | null;
     try {
       const response = await fetch(configuredEndpoint, {
-        method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8', 'Accept': 'application/json' },
         body: JSON.stringify({
           nomeCompleto: values.name,
           idade: Number(values.age),
@@ -157,9 +157,9 @@ export function ContactForm({ endpoint = contactFormConfig.endpoint }: ContactFo
           paraQuem: values.recipient,
           modalidade: values.attendance,
           tratamento: values.treatment.map(item => item === 'Outro' ? `Outro: ${values.treatmentOther}` : item),
-          website: honeypot?.value ?? '',
+          website: consent: values.consent, honeypot?.value ?? '',
         }),
-        credentials: 'omit', cache: 'no-store', referrerPolicy: 'no-referrer', redirect: 'error', signal: controller.signal,
+        credentials: 'omit', cache: 'no-store', referrerPolicy: 'no-referrer', redirect: 'follow', signal: controller.signal,
       });
       const json: unknown = response.headers.get('content-type')?.includes('application/json') ? await response.json() : null;
       const receipt = json && typeof json === 'object' ? json as Record<string, unknown> : null;
