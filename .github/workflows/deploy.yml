@@ -28,9 +28,9 @@ jobs:
 
       - run: npm ci
 
-           - run: npm run build
+      - run: npm run build
         env:
-          VITE_CONTACT_FORM_ENDPOINT: "https://script.google.com/macros/s/AKfycbwL6yWjuvwaeFPh3ZeksBMbwrqqO7B_C5q1WuzGY08eBvD3AvnTOKcbUHs5Yg9oYOZXsA/exec"
+          VITE_CONTACT_FORM_ENDPOINT: ""
 
       - uses: actions/configure-pages@v5
 
